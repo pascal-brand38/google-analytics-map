@@ -7,7 +7,7 @@
   "Algeria": {
     "lat": "28.0000272",
     "lon": "2.9999825",
-    "value": 1
+    "value": 2
   },
   "Angola": {
     "lat": "-11.8775768",
@@ -17,7 +17,7 @@
   "Argentina": {
     "lat": "-34.9964963",
     "lon": "-64.9672817",
-    "value": 33
+    "value": 35
   },
   "Armenia": {
     "lat": "40.7696272",
@@ -27,27 +27,32 @@
   "Australia": {
     "lat": "-24.7761086",
     "lon": "134.7550000",
-    "value": 50
+    "value": 62
   },
   "Austria": {
     "lat": "47.5939700",
     "lon": "14.1245600",
-    "value": 31
+    "value": 36
+  },
+  "Azerbaijan": {
+    "lat": "40.3936294",
+    "lon": "47.7872508",
+    "value": 1
   },
   "Bangladesh": {
     "lat": "24.4769288",
     "lon": "90.2934413",
-    "value": 11
+    "value": 14
   },
   "Belarus": {
     "lat": "53.4250605",
     "lon": "27.6971358",
-    "value": 15
+    "value": 16
   },
   "Belgium": {
     "lat": "50.6402809",
     "lon": "4.6667145",
-    "value": 20
+    "value": 26
   },
   "Benin": {
     "lat": "9.5293472",
@@ -62,42 +67,42 @@
   "Bosnia and Herzegovina": {
     "lat": "44.3053476",
     "lon": "17.5961467",
-    "value": 4
+    "value": 5
   },
   "Brazil": {
     "lat": "-10.3333333",
     "lon": "-53.2000000",
-    "value": 66
+    "value": 81
   },
   "Bulgaria": {
     "lat": "42.6073975",
     "lon": "25.4856617",
-    "value": 9
+    "value": 13
   },
   "Cambodia": {
     "lat": "12.5433216",
     "lon": "104.8144914",
-    "value": 2
+    "value": 3
   },
   "Canada": {
     "lat": "61.0666922",
     "lon": "-107.9917070",
-    "value": 59
+    "value": 69
   },
   "Chile": {
     "lat": "-31.7613365",
     "lon": "-71.3187697",
-    "value": 17
+    "value": 20
   },
   "China": {
     "lat": "35.0000663",
     "lon": "104.9999550",
-    "value": 313
+    "value": 367
   },
   "Colombia": {
     "lat": "4.0999170",
     "lon": "-72.9088133",
-    "value": 34
+    "value": 37
   },
   "Costa Rica": {
     "lat": "10.2735633",
@@ -122,7 +127,7 @@
   "Czechia": {
     "lat": "49.7439047",
     "lon": "15.3381061",
-    "value": 31
+    "value": 38
   },
   "Côte d’Ivoire": {
     "lat": "7.9897371",
@@ -132,7 +137,7 @@
   "Denmark": {
     "lat": "55.6702490",
     "lon": "10.3333283",
-    "value": 7
+    "value": 9
   },
   "Dominican Republic": {
     "lat": "19.0974031",
@@ -142,22 +147,22 @@
   "Ecuador": {
     "lat": "-1.3397668",
     "lon": "-79.3666965",
-    "value": 7
+    "value": 9
   },
   "Egypt": {
     "lat": "26.2540493",
     "lon": "29.2675469",
-    "value": 5
+    "value": 9
   },
   "Estonia": {
     "lat": "58.7523778",
     "lon": "25.3319078",
-    "value": 1
+    "value": 2
   },
   "Ethiopia": {
     "lat": "10.2116702",
     "lon": "38.6521203",
-    "value": 1
+    "value": 2
   },
   "Finland": {
     "lat": "63.2467777",
@@ -167,7 +172,7 @@
   "France": {
     "lat": "46.6033540",
     "lon": "1.8883335",
-    "value": 279
+    "value": 295
   },
   "Gabon": {
     "lat": "-0.8999695",
@@ -182,12 +187,12 @@
   "Germany": {
     "lat": "51.1638175",
     "lon": "10.4478313",
-    "value": 195
+    "value": 226
   },
   "Ghana": {
     "lat": "8.0300284",
     "lon": "-1.0800271",
-    "value": 4
+    "value": 5
   },
   "Gibraltar": {
     "lat": "36.1285933",
@@ -197,12 +202,12 @@
   "Greece": {
     "lat": "38.9953683",
     "lon": "21.9877132",
-    "value": 15
+    "value": 20
   },
   "Guatemala": {
     "lat": "15.5855545",
     "lon": "-90.3457590",
-    "value": 2
+    "value": 4
   },
   "Guernsey": {
     "lat": "49.4622912",
@@ -217,12 +222,12 @@
   "Hong Kong": {
     "lat": "22.3506270",
     "lon": "114.1849161",
-    "value": 41
+    "value": 48
   },
   "Hungary": {
     "lat": "47.1817585",
     "lon": "19.5060937",
-    "value": 8
+    "value": 9
   },
   "Iceland": {
     "lat": "64.9841821",
@@ -232,17 +237,17 @@
   "India": {
     "lat": "22.3511148",
     "lon": "78.6677428",
-    "value": 115
+    "value": 153
   },
   "Indonesia": {
     "lat": "-2.4833826",
     "lon": "117.8902853",
-    "value": 91
+    "value": 105
   },
   "Iran": {
     "lat": "32.6475314",
     "lon": "54.5643516",
-    "value": 11
+    "value": 12
   },
   "Iraq": {
     "lat": "33.0955793",
@@ -252,7 +257,7 @@
   "Ireland": {
     "lat": "52.8651960",
     "lon": "-7.9794599",
-    "value": 16
+    "value": 17
   },
   "Isle of Man": {
     "lat": "54.1936805",
@@ -267,12 +272,17 @@
   "Italy": {
     "lat": "42.6384261",
     "lon": "12.6742970",
-    "value": 74
+    "value": 82
   },
   "Japan": {
     "lat": "36.5748441",
     "lon": "139.2394179",
-    "value": 119
+    "value": 140
+  },
+  "Jordan": {
+    "lat": "31.1667049",
+    "lon": "36.9416280",
+    "value": 1
   },
   "Kazakhstan": {
     "lat": "48.1012954",
@@ -282,7 +292,7 @@
   "Kenya": {
     "lat": "1.4419683",
     "lon": "38.4313975",
-    "value": 7
+    "value": 10
   },
   "Kyrgyzstan": {
     "lat": "41.5089324",
@@ -292,7 +302,7 @@
   "Latvia": {
     "lat": "56.8406494",
     "lon": "24.7537645",
-    "value": 6
+    "value": 8
   },
   "Lebanon": {
     "lat": "33.8750629",
@@ -302,27 +312,32 @@
   "Lithuania": {
     "lat": "55.3500003",
     "lon": "23.7499997",
-    "value": 1
+    "value": 3
   },
   "Luxembourg": {
     "lat": "49.8158683",
     "lon": "6.1296751",
     "value": 4
   },
+  "Madagascar": {
+    "lat": "-18.9249604",
+    "lon": "46.4416422",
+    "value": 2
+  },
   "Malaysia": {
     "lat": "4.5693754",
     "lon": "102.2656823",
-    "value": 11
+    "value": 12
   },
   "Mexico": {
     "lat": "23.6585116",
     "lon": "-102.0077097",
-    "value": 79
+    "value": 82
   },
   "Moldova": {
     "lat": "47.2879608",
     "lon": "28.5670941",
-    "value": 1
+    "value": 4
   },
   "Mongolia": {
     "lat": "46.8250388",
@@ -337,7 +352,7 @@
   "Morocco": {
     "lat": "28.3347722",
     "lon": "-10.3713379",
-    "value": 7
+    "value": 9
   },
   "Mozambique": {
     "lat": "-19.3022330",
@@ -347,17 +362,17 @@
   "Myanmar (Burma)": {
     "lat": "17.1750495",
     "lon": "95.9999652",
-    "value": 3
+    "value": 4
   },
   "Netherlands": {
     "lat": "52.2434979",
     "lon": "5.6343227",
-    "value": 90
+    "value": 106
   },
   "New Zealand": {
     "lat": "-41.5000831",
     "lon": "172.8344077",
-    "value": 22
+    "value": 24
   },
   "Nicaragua": {
     "lat": "12.6090157",
@@ -367,7 +382,7 @@
   "Nigeria": {
     "lat": "9.6000359",
     "lon": "7.9999721",
-    "value": 3
+    "value": 5
   },
   "North Macedonia": {
     "lat": "41.6171214",
@@ -377,7 +392,7 @@
   "Norway": {
     "lat": "61.1529386",
     "lon": "8.7876653",
-    "value": 8
+    "value": 14
   },
   "Pakistan": {
     "lat": "30.3308401",
@@ -402,17 +417,17 @@
   "Peru": {
     "lat": "-6.8699697",
     "lon": "-75.0458515",
-    "value": 28
+    "value": 35
   },
   "Philippines": {
     "lat": "12.7503486",
     "lon": "122.7312101",
-    "value": 26
+    "value": 32
   },
   "Poland": {
     "lat": "52.2159330",
     "lon": "19.1344220",
-    "value": 105
+    "value": 123
   },
   "Portugal": {
     "lat": "39.6621648",
@@ -427,12 +442,12 @@
   "Romania": {
     "lat": "45.9852129",
     "lon": "24.6859225",
-    "value": 10
+    "value": 18
   },
   "Russia": {
     "lat": "64.6863136",
     "lon": "97.7453061",
-    "value": 54
+    "value": 71
   },
   "Saudi Arabia": {
     "lat": "25.6242618",
@@ -447,37 +462,37 @@
   "Serbia": {
     "lat": "44.0243229",
     "lon": "21.0765743",
-    "value": 17
+    "value": 18
   },
   "Singapore": {
     "lat": "1.3571070",
     "lon": "103.8194992",
-    "value": 218
+    "value": 259
   },
   "Slovakia": {
     "lat": "48.7411522",
     "lon": "19.4528646",
-    "value": 14
+    "value": 16
   },
   "Slovenia": {
     "lat": "46.1199444",
     "lon": "14.8153333",
-    "value": 4
+    "value": 6
   },
   "South Africa": {
     "lat": "-28.8166236",
     "lon": "24.9916390",
-    "value": 16
+    "value": 17
   },
   "South Korea": {
     "lat": "36.6383920",
     "lon": "127.6961188",
-    "value": 18
+    "value": 21
   },
   "Spain": {
     "lat": "39.3260685",
     "lon": "-4.8379791",
-    "value": 109
+    "value": 125
   },
   "Sri Lanka": {
     "lat": "7.5554942",
@@ -487,22 +502,22 @@
   "Sweden": {
     "lat": "59.6749712",
     "lon": "14.5208584",
-    "value": 32
+    "value": 41
   },
   "Switzerland": {
     "lat": "46.7985624",
     "lon": "8.2319736",
-    "value": 24
+    "value": 30
   },
   "Taiwan": {
     "lat": "23.9739374",
     "lon": "120.9820179",
-    "value": 26
+    "value": 30
   },
   "Thailand": {
     "lat": "14.8971921",
     "lon": "100.8327300",
-    "value": 34
+    "value": 40
   },
   "Togo": {
     "lat": "8.7800265",
@@ -512,7 +527,7 @@
   "Türkiye": {
     "lat": "39.2940760",
     "lon": "35.2316631",
-    "value": 25
+    "value": 29
   },
   "Uganda": {
     "lat": "1.5333554",
@@ -522,41 +537,46 @@
   "Ukraine": {
     "lat": "49.4871968",
     "lon": "31.2718321",
-    "value": 36
+    "value": 43
   },
   "United Arab Emirates": {
     "lat": "24.0002488",
     "lon": "53.9994829",
-    "value": 7
+    "value": 9
   },
   "United Kingdom": {
     "lat": "54.7023545",
     "lon": "-3.2765753",
-    "value": 169
+    "value": 215
   },
   "United States": {
     "lat": "39.7837304",
     "lon": "-100.4458820",
-    "value": 458
+    "value": 583
   },
   "Uruguay": {
     "lat": "-32.8755548",
     "lon": "-56.0201525",
-    "value": 6
+    "value": 8
   },
   "Uzbekistan": {
     "lat": "41.3237300",
     "lon": "63.9528098",
-    "value": 1
+    "value": 2
   },
   "Venezuela": {
     "lat": "8.0018709",
     "lon": "-66.1109318",
-    "value": 10
+    "value": 11
   },
   "Vietnam": {
     "lat": "15.9266657",
     "lon": "107.9650855",
-    "value": 44
+    "value": 47
+  },
+  "Zimbabwe": {
+    "lat": "-18.4554963",
+    "lon": "29.7468414",
+    "value": 1
   }
 }

@@ -2,11 +2,20 @@
   "3dinterior": {
     "url": "https://github.com/nearmelab/3dinterior"
   },
+  "8-bitquest": {
+    "url": "https://github.com/Astro-Craft-Theme/8-BitQuest"
+  },
+  "a-quiet-publication": {
+    "url": "https://github.com/Liyuk/astro-fourfold"
+  },
   "a-simple-dynamic-theme": {
     "url": "https://github.com/LuoYuXuanRyan/radish_garden"
   },
   "a-static-photo-gallery-template-built-with-astro": {
     "url": "https://github.com/nemoizm/memori"
+  },
+  "academic-pages-astro": {
+    "url": "https://github.com/arghyadipchak/academicpages-astro"
   },
   "academic-portfolio-astro": {
     "url": "https://github.com/rubzip/academic-portfolio-astro/"
@@ -32,6 +41,9 @@
   "ai-chat-bot": {
     "url": "https://github.com/Marve10s/Astro-Vercel-SDK-AI-Chatbot"
   },
+  "ai-ready-premium-creative-agency-template": {
+    "url": "https://github.com/Wiktorkulas51/template-t001-nova"
+  },
   "airy-personal-page": {
     "url": "https://github.com/ifeevel/airy-personal-page"
   },
@@ -46,6 +58,9 @@
   },
   "alkaline": {
     "url": "https://github.com/AMagicianNamedGob/alkaline"
+  },
+  "amazing-mare-blog": {
+    "url": "https://github.com/Niceeepoiu/mare-blog"
   },
   "angie-simple-portfolio-template": {
     "url": "https://github.com/anthonylan/angie"
@@ -77,6 +92,9 @@
   "as-folio": {
     "url": "https://github.com/dadangnh/as-folio"
   },
+  "astara": {
+    "url": "https://github.com/aplswd-themes/astara"
+  },
   "asterris": {
     "url": "https://github.com/yCENzh/Fuwari-yCENzh"
   },
@@ -89,11 +107,29 @@
   "astro-academia": {
     "url": "https://github.com/maiobarbero/astro_academia"
   },
+  "astro-ai-docs": {
+    "url": "https://github.com/fengyiqicoder/astro-ai-docs"
+  },
+  "astro-ai-landing-page": {
+    "url": "https://github.com/fengyiqicoder/astro-ai-landing"
+  },
+  "astro-ai-shop": {
+    "url": "https://github.com/fengyiqicoder/astro-ai-shop"
+  },
+  "astro-ai-starter": {
+    "url": "https://github.com/fengyiqicoder/astro-ai-starter"
+  },
   "astro-air-bento": {
     "url": "https://github.com/deventw/astro-air-bento"
   },
+  "astro-art-portfolio": {
+    "url": "https://github.com/EmaSuriano/astro-art-portfolio"
+  },
   "astro-astro-v6": {
     "url": "https://github.com/webvs2/astro-art-template"
+  },
+  "astro-awesome-cv": {
+    "url": "https://github.com/sht/astro-awesome-cv"
   },
   "astro-base": {
     "url": "https://github.com/jonnysmillie/astro-base"
@@ -103,6 +139,9 @@
   },
   "astro-bash": {
     "url": "https://github.com/jjunlob074/ASTRObash"
+  },
+  "astro-bearblog": {
+    "url": "https://github.com/harleyjwilson/astro-bearblog"
   },
   "astro-big-doc": {
     "url": "https://github.com/MicroWebStacks/astro-big-doc",
@@ -149,6 +188,9 @@
   "astro-developer-portfolio-template": {
     "url": "https://github.com/devidevio/astro-developer-portfolio-template"
   },
+  "astro-distro": {
+    "url": "https://github.com/ansango/astro-distro"
+  },
   "astro-dracula-blog": {
     "url": "https://github.com/BlockLune/astro-dracula-blog"
   },
@@ -173,6 +215,9 @@
   "astro-fox": {
     "url": "https://github.com/LimChaeJune/astro-fox"
   },
+  "astro-frame-shift": {
+    "url": "https://github.com/EmaSuriano/astro-frame-shift"
+  },
   "astro-full-starter": {
     "url": "https://github.com/cokeposada/astro-full-starter"
   },
@@ -190,6 +235,9 @@
   },
   "astro-international-starter": {
     "url": "https://github.com/hdz-Mastery/astro_international_starter"
+  },
+  "astro-jing": {
+    "url": "https://github.com/ziteh/astro-jing-theme"
   },
   "astro-keel": {
     "url": "https://github.com/kpab/astro-keel"
@@ -209,6 +257,9 @@
   "astro-modular": {
     "url": "https://github.com/davidvkimball/astro-modular"
   },
+  "astro-monorepo-starter-landing-page-blog": {
+    "url": "https://github.com/casoon/astro-v7-template"
+  },
   "astro-multipage-portfolio": {
     "url": "https://github.com/tomcomtang/astro-multiplepage-portfolio"
   },
@@ -224,6 +275,12 @@
   "astro-news": {
     "url": "https://github.com/Mrahmani71/astro-news"
   },
+  "astro-njx-store": {
+    "url": "https://github.com/njbSaab/astro-njx-store"
+  },
+  "astro-palette": {
+    "url": "https://github.com/joshruggles/astro-palette"
+  },
   "astro-persona-portfolio-blog": {
     "url": "https://github.com/bakate/astro-theme-starter"
   },
@@ -232,6 +289,12 @@
   },
   "astro-photo-grid": {
     "url": "https://github.com/evadecker/astro-photo-grid"
+  },
+  "astro-plain": {
+    "url": "https://github.com/aaakul/astro-plain"
+  },
+  "astro-portfolio-blog-wiki-template-editorial-website-starter": {
+    "url": "https://github.com/EloyEMC/astro-porfolio-blog-wiki-template"
   },
   "astro-portfolio-landing-page-theme": {
     "url": "https://github.com/MarcusHoltz/astro-portfolio-theme"
@@ -244,6 +307,9 @@
   },
   "astro-resume": {
     "url": "https://github.com/EmaSuriano/astro-resume"
+  },
+  "astro-resume-minimal-template": {
+    "url": "https://github.com/kanadgupta/astro-resume-minimal-template"
   },
   "astro-resume-theme": {
     "url": "https://github.com/wasutz/astro-resume-theme"
@@ -259,6 +325,9 @@
   },
   "astro-scifi-ui": {
     "url": "https://github.com/jonnysmillie/astro-sci-fi-ui"
+  },
+  "astro-seo": {
+    "url": "https://github.com/druedaro/astro-seo-theme"
   },
   "astro-services-marketing-sidebar-apex-theme": {
     "url": "https://github.com/MarcusHoltz/astro-marketing-theme"
@@ -323,8 +392,14 @@
   "astro-vim": {
     "url": "https://github.com/albertoperdomo2/astro-vim"
   },
+  "astro-wanderer": {
+    "url": "https://github.com/igagansingh/astro-wanderer"
+  },
   "astro-webstack": {
     "url": "https://github.com/zionfuo/astro-webstack"
+  },
+  "astro-wellness": {
+    "url": "https://github.com/Domenico-Tenace-Open-Labs/astro-wellness"
   },
   "astro-whono": {
     "url": "https://github.com/cxro/astro-whono"
@@ -334,6 +409,9 @@
   },
   "astro-zen-blog": {
     "url": "https://github.com/larry-xue/astro-zen-blog"
+  },
+  "astroarabia": {
+    "url": "https://github.com/almahers/astroarabia"
   },
   "astroblog": {
     "url": "https://github.com/nicdun/astro-tech-blog"
@@ -440,8 +518,14 @@
   "astrosaas": {
     "url": "https://github.com/michael-andreuzza/astrosaas"
   },
+  "astrosage": {
+    "url": "https://github.com/chintak/astro-sage"
+  },
   "astroship": {
     "url": "https://github.com/surjithctly/astroship"
+  },
+  "astrowebtheme-free": {
+    "url": "https://github.com/nviewsweb/astrowebtheme-free"
   },
   "astrozen-personal-portfolio-website": {
     "url": "https://github.com/immois/astro-zen"
@@ -467,6 +551,9 @@
   "bigspring-light-astro": {
     "url": "https://github.com/themefisher/bigspring-light-astro?aff=ab"
   },
+  "biluo": {
+    "url": "https://github.com/Just-Passersby/astro-biluo"
+  },
   "biolinklinktree-clone": {
     "url": "https://github.com/fishingelephants/astro-biolink-kit"
   },
@@ -488,6 +575,15 @@
   "blog": {
     "url": "https://github.com/withastro/astro/tree/main/examples/blog"
   },
+  "blog-hishaku": {
+    "url": "https://github.com/pithos-day/blog-hishaku"
+  },
+  "blogcordv2": {
+    "url": "https://github.com/tanmaydot/BlogCord"
+  },
+  "bloggpt": {
+    "url": "https://github.com/Raincarnator/astro-theme-BlogGPT"
+  },
   "blogsmith-free": {
     "url": "https://github.com/Cosmic-Themes/blogsmith-free"
   },
@@ -506,6 +602,9 @@
   "bookworm-light-astro": {
     "url": "https://github.com/themefisher/bookworm-light-astro/?aff=ab"
   },
+  "boutique": {
+    "url": "https://github.com/Sv3nskie/astro-theme-boutique"
+  },
   "brandcrafters-agency-website": {
     "url": "https://github.com/bcms/starters/tree/master/astro/agency"
   },
@@ -523,6 +622,9 @@
   },
   "buildmart-building-materials-e-commerce-theme": {
     "url": "https://github.com/helmibamualim/Kantong-Aplikasi-Tema-Astro-Js"
+  },
+  "butterfly": {
+    "url": "https://github.com/nova1751/astro-butterfly"
   },
   "c00d-astro-directory": {
     "url": "https://github.com/alekblom/c00d-astro-directory"
@@ -566,8 +668,14 @@
   "chirping-astro": {
     "url": "https://github.com/kannansuresh/chirping-astro"
   },
+  "citrusgrid": {
+    "url": "https://github.com/rightdoor/citrus-grid"
+  },
   "clay": {
     "url": "https://github.com/advitiyan-png/clay-astro-theme"
+  },
+  "cloomba-conference": {
+    "url": "https://github.com/cloomba/conference-template"
   },
   "codefolio": {
     "url": "https://github.com/danielunited/codefolio"
@@ -578,8 +686,17 @@
   "conference-website": {
     "url": "https://github.com/bcms/starters/tree/master/astro/conference"
   },
+  "constructa": {
+    "url": "https://github.com/MiraHikari/astro-constructivist"
+  },
+  "contour": {
+    "url": "https://github.com/formgong-hq/contour-astro"
+  },
   "cooper": {
     "url": "https://github.com/GladTek/Cooper"
+  },
+  "craftline": {
+    "url": "https://github.com/formgong/craftline-astro-theme"
   },
   "crypgo-shadcn-ui-crypto-landing-page-template-free": {
     "url": "https://github.com/shadcnspace/crypgo-shadcn-ui-landingpage"
@@ -599,6 +716,9 @@
   "dark-minimal": {
     "url": "https://github.com/Gothsec/Portfolio"
   },
+  "darkminimal": {
+    "url": "https://github.com/Gothsec/dark-minimal"
+  },
   "darkness": {
     "url": "https://github.com/kpab/astro-darkness"
   },
@@ -607,6 +727,12 @@
   },
   "datanova": {
     "url": "https://github.com/mearashadowfax/DataNova"
+  },
+  "daybook": {
+    "url": "https://github.com/God-2077/astro-daybook",
+    "use": [
+      "lightgallery"
+    ]
   },
   "decker": {
     "url": "https://github.com/jessgaspardev/decker"
@@ -635,14 +761,35 @@
   "dockit-astro": {
     "url": "https://themefisher.com/products/dockit-astro?aff=ab"
   },
+  "domuspicturae": {
+    "url": "https://github.com/mearashadowfax/DomusPicturae"
+  },
+  "dong": {
+    "url": "https://github.com/riceball-tw/dong"
+  },
+  "dotcv": {
+    "url": "https://github.com/tjaugust01/dotcv"
+  },
   "dounut": {
     "url": "https://github.com/CrystallizeAPI/dounut-astro"
+  },
+  "draftbase-blog": {
+    "url": "https://github.com/draftbase-co/example-blog"
+  },
+  "draftbase-portfolio": {
+    "url": "https://github.com/draftbase-co/example-portfolio"
   },
   "dyson-inspired": {
     "url": "https://www.flux-theme.online/gallery/dyson-template"
   },
+  "eastward": {
+    "url": "https://github.com/mbelliot/eastward"
+  },
   "elementary": {
     "url": "https://github.com/wpinfusion/elementary"
+  },
+  "elias-vent-portfolio-template": {
+    "url": "https://github.com/agnilem/elias-vent-astro"
   },
   "elon-kernel": {
     "url": "https://github.com/elonwoo-02/elon-kernel.git"
@@ -652,6 +799,12 @@
   },
   "entropic": {
     "url": "https://github.com/CuB3y0nd/entropic"
+  },
+  "ermaozi": {
+    "url": "https://github.com/ermaozi/astro-theme-ermaozi",
+    "use": [
+      "swiper"
+    ]
   },
   "esquelete-cv": {
     "url": "https://github.com/mmouzo/astro-cv-esquelete"
@@ -686,6 +839,12 @@
   "fomalhaut": {
     "url": "https://github.com/majesticooss/fomalhaut"
   },
+  "forma-construction-and-renovation": {
+    "url": "https://github.com/Wiktorkulas51/forma-astro-template",
+    "use": [
+      "leaflet"
+    ]
+  },
   "foxi": {
     "url": "https://github.com/oxygenna-themes/foxi-astro-theme"
   },
@@ -701,6 +860,9 @@
   "frosti": {
     "url": "https://github.com/EveSunMaple/Frosti"
   },
+  "fumika": {
+    "url": "https://github.com/iyanarmanda/fumika"
+  },
   "fuwari": {
     "url": "https://github.com/saicaca/fuwari"
   },
@@ -710,14 +872,29 @@
   "gate": {
     "url": "https://github.com/sarasate/gate"
   },
+  "gazette": {
+    "url": "https://github.com/ondelva/astro-theme-gazette"
+  },
   "generative-ai-company-theme": {
     "url": "https://github.com/ctrimm/astro-genai-startup-theme"
   },
   "global-financial-starter-multilingual-template": {
     "url": "https://github.com/bejamas/astro-storyblok-finance-starter"
   },
+  "gloss": {
+    "url": "https://github.com/ondelva/astro-theme-gloss"
+  },
   "glyptodon": {
     "url": "https://github.com/yakbrother/glyptodon/"
+  },
+  "good-looking-basics-blog": {
+    "url": "https://github.com/ruijieking/ruijieking.github.io"
+  },
+  "grimorio": {
+    "url": "https://github.com/sud0pls/Grimorio-astro"
+  },
+  "growing-galaxy": {
+    "url": "https://github.com/OwenCedaric/GrowingGalaxy/tree/starter"
   },
   "grunge": {
     "url": "https://github.com/jessgaspardev/grunge"
@@ -725,8 +902,17 @@
   "haiku-reels": {
     "url": "https://github.com/joackob/haiku-reels-astro"
   },
+  "halftone": {
+    "url": "https://github.com/ondelva/astro-theme-halftone"
+  },
   "healnet": {
     "url": "https://github.com/anastasiiaxfr/HealNet"
+  },
+  "healthcore-medical-healthcare-template": {
+    "url": "https://github.com/galawar/medicsare",
+    "use": [
+      "splide"
+    ]
   },
   "hello-astro": {
     "url": "https://github.com/hellotham/hello-astro",
@@ -747,11 +933,20 @@
   "i18n-starter": {
     "url": "https://github.com/psephopaiktes/astro-i18n-starter"
   },
+  "ink": {
+    "url": "https://github.com/willimt/astro-theme-ink"
+  },
   "ink-personal-website": {
     "url": "https://github.com/SIPC/sipc.ink"
   },
   "ink-shadcn-ui-blog-landing-page-template-free": {
     "url": "https://github.com/shadcnstudio/shadcn-astro-ink-landing-page-free"
+  },
+  "inkfolio": {
+    "url": "https://github.com/respectevery01/inkfolio"
+  },
+  "inkline": {
+    "url": "https://github.com/kokitree/Inkline.git"
   },
   "innotech-template": {
     "url": "https://github.com/uno-forge-hub/agency-lading-page-astro"
@@ -774,8 +969,17 @@
   "jetstream": {
     "url": "https://github.com/CloudCannon/jetstream-astro-template/"
   },
+  "kairo-saas-landing-page-theme": {
+    "url": "https://github.com/Pixels71/kairo-astro"
+  },
   "kaizen-minimal-portfolio": {
     "url": "https://github.com/bytekai/minimal-astro-portfolio"
+  },
+  "kanade": {
+    "url": "https://github.com/sudoriaa/Kanade-Astro/tree/codex/astro-theme"
+  },
+  "kavelle": {
+    "url": "https://github.com/formgong-hq/kavelle-astro"
   },
   "kepler": {
     "url": "https://github.com/kpab/astro-kepler"
@@ -785,6 +989,9 @@
   },
   "kiss-keep-it-simple-stupid-minimal-portfolio-template": {
     "url": "https://github.com/Spikeysanju/sanju.sh"
+  },
+  "kite-fintech-app-landing-page": {
+    "url": "https://github.com/Wiktorkulas51/kite-astro-template"
   },
   "koharu": {
     "url": "https://github.com/cosZone/astro-koharu"
@@ -798,8 +1005,23 @@
   "landing-page-book": {
     "url": "https://github.com/candidosales/landing-page-book-astro-svelte-tailwind"
   },
+  "landpack": {
+    "url": "https://github.com/lauroguedes/landpack"
+  },
+  "lapse-ai-saas-template": {
+    "url": "https://github.com/agnilem/lapse-astro"
+  },
+  "latentfolio": {
+    "url": "https://github.com/Dharani-Eswaramurthi/latentfolio.git"
+  },
+  "lattice": {
+    "url": "https://github.com/formgong-hq/lattice-astro"
+  },
   "launchpad": {
     "url": "https://github.com/roicort/launchpad"
+  },
+  "leader": {
+    "url": "https://github.com/ondelva/astro-theme-leader"
   },
   "legal-staff": {
     "url": "https://github.com/Lautaro-R-collins/legal-staff.git"
@@ -809,6 +1031,9 @@
   },
   "lipi": {
     "url": "https://github.com/thelocalhoststudio/lipi"
+  },
+  "liquid-glass-blog": {
+    "url": "https://github.com/nivinvysakh/devlog-astro-template"
   },
   "litefolio": {
     "url": "https://github.com/gonzalochale/litefolio"
@@ -822,11 +1047,20 @@
   "lonetrail": {
     "url": "https://github.com/ChongxiSama/Lonetrail"
   },
+  "lotus": {
+    "url": "https://github.com/prosefly/astro-template-lotus-starter"
+  },
   "low-power-blog": {
     "url": "https://github.com/temaprint/eco"
   },
+  "lucenta": {
+    "url": "https://github.com/xocothemes/lucenta"
+  },
   "lucode-starlight-theme": {
     "url": "https://github.com/lucas-labs/lucode-starlight-theme"
+  },
+  "lumen-astro-starter": {
+    "url": "https://github.com/santi020k/lumen/tree/main/examples/astro-starter"
   },
   "lumio-lite-free-astro-theme-for-agencies-startups-it-services": {
     "url": "https://getastrothemes.com/astro-themes/lumio-lite/?utm_source=astrobuild&utm_medium=directory&utm_campaign=lumio-free&utm_content=folex-free-buy-button",
@@ -843,14 +1077,26 @@
   "macos-terminal-portfolio": {
     "url": "https://github.com/JohnnyCulbreth/macos-terminal-portfolio"
   },
+  "mailer": {
+    "url": "https://github.com/xocothemes/mailer"
+  },
   "mainline": {
     "url": "https://github.com/shadcnblocks/mainline-astro-template"
+  },
+  "maison-classic-luxury-storefront": {
+    "url": "https://github.com/njbSaab/astro-njx-maison"
   },
   "manduca": {
     "url": "https://github.com/jomorespi/manduca"
   },
+  "marby-real-estate-template": {
+    "url": "https://github.com/agnilem/marby-astro"
+  },
   "marketing-developers-personal-blog": {
     "url": "https://github.com/guihubie/free-astro-template"
+  },
+  "masthead": {
+    "url": "https://github.com/ondelva/astro-theme-masthead"
   },
   "matix-template": {
     "url": "https://github.com/MatixLab/matix-blog/tree/v5"
@@ -861,8 +1107,14 @@
   "medical-coverage-marketing": {
     "url": "https://github.com/Lautaro-R-collins/obra-social-landing.git"
   },
+  "mello": {
+    "url": "https://github.com/Almango/Mello"
+  },
   "melody": {
     "url": "https://github.com/ouranoshong/astro-melody-starter"
+  },
+  "memory-atlas": {
+    "url": "https://github.com/Liyuk/astro-memory-atlas"
   },
   "meo": {
     "url": "https://github.com/miaobuao/astro-theme-meo-minimalism"
@@ -927,11 +1179,17 @@
   "minimalistic-portfolio": {
     "url": "https://github.com/shonebinu/portfolio/"
   },
+  "minrock": {
+    "url": "https://github.com/rnt-rez/minrock"
+  },
   "mintaka": {
     "url": "https://github.com/majesticooss/mintaka"
   },
   "minted-directory": {
     "url": "https://github.com/masterkram/minted-directory-astro"
+  },
+  "misthaven": {
+    "url": "https://github.com/CnBarrier404/astro-theme-misthaven"
   },
   "mizu-light": {
     "url": "https://github.com/oxygenna-themes/mizu-light-astro-theme",
@@ -963,6 +1221,12 @@
   "monakit": {
     "url": "https://github.com/monakit/monakit"
   },
+  "monograph": {
+    "url": "https://github.com/xocothemes/monograph"
+  },
+  "monoline": {
+    "url": "https://github.com/ondelva/astro-theme-monoline"
+  },
   "monolume": {
     "url": "https://github.com/heshify/monolume"
   },
@@ -990,14 +1254,29 @@
   "nice-tat": {
     "url": "https://github.com/ThatGuySam/nice-tat"
   },
+  "nightshift-ai-saas-landing-page": {
+    "url": "https://github.com/Wiktorkulas51/nightshift-astro-template"
+  },
   "nikola-tesla": {
     "url": "https://github.com/iann-mathaiya/nikola-tesla"
+  },
+  "noble-muse-editorial-fashion-storefront": {
+    "url": "https://github.com/njbSaab/astro-njx-muse"
   },
   "nordlys": {
     "url": "https://github.com/FjellOverflow/nordlys"
   },
   "northendlab-light-astro": {
     "url": "https://themefisher.com/products/northendlab-light-astro/?aff=ab"
+  },
+  "northlight": {
+    "url": "https://github.com/Sv3nskie/astro-theme-northlight"
+  },
+  "notion-blog": {
+    "url": "https://github.com/humbornjo/noblog-starter"
+  },
+  "notion-like-bento-blog": {
+    "url": "https://github.com/dgddgd314/astro-bento-blog-template"
   },
   "nulltrace": {
     "url": "https://github.com/andreialba/nulltrace"
@@ -1017,17 +1296,29 @@
   "openlinks": {
     "url": "https://github.com/E10YDEV/OpenLinks"
   },
+  "operstack-astro-starter": {
+    "url": "https://github.com/oper-stack/astro-starter"
+  },
+  "orrery": {
+    "url": "https://github.com/formgong/orrery-astro-theme"
+  },
   "ovidius": {
     "url": "https://github.com/JustGoodUI/ovidius-astro-theme"
   },
   "paperastro": {
     "url": "https://github.com/fabformhub/paperastro"
   },
+  "parley-ai-agent-saas-template": {
+    "url": "https://github.com/agnilem/parley-astro"
+  },
   "patrika": {
     "url": "https://github.com/thelocalhoststudio/patrika"
   },
   "pawstronaut": {
     "url": "https://github.com/wpinfusion/pawstronaut"
+  },
+  "payday": {
+    "url": "https://github.com/xocothemes/payday"
   },
   "payflo-fintech-saas-payroll-theme": {
     "url": "https://github.com/ctrimm/astro-payroll-solution-theme"
@@ -1044,8 +1335,14 @@
   "photography-theme": {
     "url": "https://github.com/erfianugrah/revista-3"
   },
+  "pilcrow": {
+    "url": "https://github.com/ondelva/astro-theme-pilcrow"
+  },
   "pinwheel": {
     "url": "https://github.com/themefisher/pinwheel-astro/?aff=ab"
+  },
+  "plainblog": {
+    "url": "https://github.com/wutongyuonce/PlainBlog"
   },
   "plainpage": {
     "url": "https://github.com/ChurchTao/PlainPage"
@@ -1061,6 +1358,9 @@
   },
   "polyglow": {
     "url": "https://github.com/idimilabs/Polyglow"
+  },
+  "popular": {
+    "url": "https://github.com/mariatta/astro-theme-popular"
   },
   "portfolio": {
     "url": "https://github.com/withastro/astro/tree/main/examples/portfolio"
@@ -1086,6 +1386,9 @@
   "prima-persona": {
     "url": "https://lexingtonthemes.com/templates/primapersona/"
   },
+  "print": {
+    "url": "https://github.com/riceball-tw/print"
+  },
   "print-friendly-portfolio-cv": {
     "url": "https://github.com/Smilesharks/dev-portfolio"
   },
@@ -1101,6 +1404,9 @@
   "projects-portfolio": {
     "url": "https://github.com/masoudsoleymani/projects-portfolio-template"
   },
+  "pudding": {
+    "url": "https://github.com/huamurui/pudding"
+  },
   "pulsar": {
     "url": "https://github.com/amirdaraee/astro-pulsar"
   },
@@ -1112,6 +1418,12 @@
   },
   "purfectly-zen": {
     "url": "https://github.com/fauziralpiandi/purrfectly-zen-astro"
+  },
+  "quarry": {
+    "url": "https://github.com/ondelva/astro-theme-quarry"
+  },
+  "quell": {
+    "url": "https://github.com/formgong-hq/quell-astro"
   },
   "quick-astro": {
     "url": "https://github.com/tinogasta-labs/quick-web"
@@ -1134,11 +1446,17 @@
   "recruit": {
     "url": "https://github.com/anastasiiaxfr/Recruit"
   },
+  "reef": {
+    "url": "https://github.com/alohapixelcom-hash/reef"
+  },
   "refined-x": {
     "url": "https://github.com/tower1229/Refined-X"
   },
   "reimu": {
     "url": "https://github.com/D-Sketon/astro-theme-reimu"
+  },
+  "retro-tui-portfolio": {
+    "url": "https://github.com/nivinvysakh/astro-tui-portfolio"
   },
   "retypeset": {
     "url": "https://github.com/radishzzz/astro-theme-retypeset"
@@ -1155,6 +1473,12 @@
   "ricoui-starter": {
     "url": "https://github.com/ricocc/ricoui-astro-starter/"
   },
+  "riviera-villa-lite": {
+    "url": "https://github.com/riviera-themes/riviera-villa-lite"
+  },
+  "runlog-lite-free-ai-agent-landing-page-theme": {
+    "url": "https://github.com/pasha2do-cyber/runlog-astro-lite"
+  },
   "ryze": {
     "url": "https://github.com/8366888C/Ryze"
   },
@@ -1170,8 +1494,14 @@
   "scholar-lite": {
     "url": "https://github.com/fjd2004711/scholar-lite"
   },
+  "scholarly": {
+    "url": "https://github.com/jxpeng98/astro-theme-scholars"
+  },
   "screwfast": {
     "url": "https://github.com/mearashadowfax/ScrewFast"
+  },
+  "seasons": {
+    "url": "https://github.com/nicomiguelino/astro-seasons"
   },
   "self-esteem": {
     "url": "https://github.com/m-durana/self-esteem-astro"
@@ -1196,6 +1526,12 @@
   },
   "shblog-next": {
     "url": "https://github.com/510208/sh-blog-next/"
+  },
+  "shirone": {
+    "url": "https://github.com/LyraVoid/Shirone"
+  },
+  "shoal": {
+    "url": "https://github.com/formgong/shoal-astro-theme"
   },
   "shokax": {
     "url": "https://github.com/theme-shoka-x/astro-blog-shokax"
@@ -1227,6 +1563,9 @@
   "sleek-minimal-developer-portfolio-website": {
     "url": "https://github.com/Louai-Zokerburg/louai"
   },
+  "small-business-starter-version-2": {
+    "url": "https://github.com/alancuenca/small-business-starter-v2"
+  },
   "small-business-template": {
     "url": "https://github.com/Dillonpw/small-bis"
   },
@@ -1236,8 +1575,17 @@
   "so-basic-blog-template": {
     "url": "https://github.com/lukeska/sobasic"
   },
+  "solenne": {
+    "url": "https://github.com/Sv3nskie/astro-theme-solenne"
+  },
+  "solitude": {
+    "url": "https://github.com/everfu/astro-solitude"
+  },
   "sorollaportfolio": {
     "url": "https://github.com/jramma/sorollaportfolio"
+  },
+  "space": {
+    "url": "https://github.com/EloyEMC/bilingual-astro-editorial-template"
   },
   "space-ahead": {
     "url": "https://github.com/djsiddz/space-ahead"
@@ -1253,6 +1601,9 @@
   },
   "sr-stodio-movie-theme": {
     "url": "https://github.com/ToggleKit/SR_Stodio"
+  },
+  "st-ai-agency": {
+    "url": "https://github.com/striviothemes/ST-AI-Agency"
   },
   "stablo-blog-template": {
     "url": "https://github.com/web3templates/stablo-astro"
@@ -1314,6 +1665,15 @@
   "storyteller": {
     "url": "https://github.com/hasinhayder/storyteller-astro"
   },
+  "stratus": {
+    "url": "https://github.com/CloudCannon/stratus-astro-documentation-template"
+  },
+  "studio-pulse": {
+    "url": "https://github.com/DomeT99/studio-pulse"
+  },
+  "sumi": {
+    "url": "https://github.com/kpab/astro-sumi"
+  },
   "supabase-serverside": {
     "url": "https://github.com/fracalo/astro-supabase-ss"
   },
@@ -1326,6 +1686,9 @@
   "swissfolio": {
     "url": "https://github.com/michael-andreuzza/swissfolio"
   },
+  "swp-freelancer-portfolio": {
+    "url": "https://github.com/Scintillaweb/swp-freelancer-portfolio"
+  },
   "t3ma-blog": {
     "url": "https://github.com/temaprint/t3ma"
   },
@@ -1335,14 +1698,23 @@
   "tastyyy-restaurant-website": {
     "url": "https://github.com/bcms/starters/tree/master/astro/restaurant"
   },
+  "tearsheet": {
+    "url": "https://github.com/ondelva/astro-theme-tearsheet"
+  },
   "techstore-ecommers": {
     "url": "https://github.com/Lautaro-R-collins/E-commer-Astro.git"
   },
   "terminal-astro": {
     "url": "https://github.com/faizov/astro-terminal"
   },
+  "terminal-noir": {
+    "url": "https://github.com/nandomoreirame/terminalnoir-astro-theme"
+  },
   "the-artham-summit": {
     "url": "https://github.com/RaikarPravin/artham-ai-summit"
+  },
+  "the-headless-journal": {
+    "url": "https://github.com/rkxbeta/headless-wordpress-astro-demo"
   },
   "the-podium-podcast-website": {
     "url": "https://github.com/bcms/starters/tree/master/astro/podcast"
@@ -1359,8 +1731,14 @@
   "token-template": {
     "url": "https://github.com/ArnavK-09/token-template"
   },
+  "tomoshibi": {
+    "url": "https://github.com/c12o-dev/tomoshibi"
+  },
   "tone": {
     "url": "https://github.com/hanityx/astro-tone"
+  },
+  "towardslight": {
+    "url": "https://github.com/iceforYuri/TowardsLight"
   },
   "track-shadcn-ui-changelog-landing-page-template-free": {
     "url": "https://github.com/shadcnstudio/shadcn-astro-track-landing-page-free"
@@ -1374,6 +1752,9 @@
   },
   "twilight": {
     "url": "https://github.com/Spr-Aachen/Twilight"
+  },
+  "twoism": {
+    "url": "https://github.com/esafev/twoism"
   },
   "typewriter": {
     "url": "https://github.com/roicort/typewriter"
@@ -1396,6 +1777,9 @@
   "vanguard-zen-military-security-template": {
     "url": "https://github.com/Zyrexnn/tempalate-militarywebsite"
   },
+  "varsha": {
+    "url": "https://github.com/yethikrishna/web-ui-template"
+  },
   "veka": {
     "url": "https://github.com/masmuss/veka"
   },
@@ -1410,6 +1794,9 @@
   },
   "vitesse-theme-for-astro": {
     "url": "https://github.com/kaivanwong/astro-theme-vitesse"
+  },
+  "vitrine": {
+    "url": "https://github.com/ondelva/astro-theme-vitrine"
   },
   "viva-medical-healthcare-astro-theme": {
     "url": "https://github.com/web-stacked/healthcare-astro-theme"
@@ -1441,8 +1828,14 @@
   "whisper": {
     "url": "https://github.com/JustSteveKing/astro-whisper"
   },
+  "wqqzdev": {
+    "url": "https://github.com/imwqqz/wqqz.dev"
+  },
   "y-astro-scholar": {
     "url": "https://github.com/whydevils/astro-scholar"
+  },
+  "yoga-fitness": {
+    "url": "https://github.com/Scintillaweb/Yoga-Fitness"
   },
   "yukina": {
     "url": "https://github.com/WhitePaper233/yukina"
@@ -1464,5 +1857,8 @@
   },
   "zenix": {
     "url": "https://github.com/farrosfr/zenix"
+  },
+  "zolt-shadcn-ui-portfolio-landing-page-template": {
+    "url": "https://github.com/shadcnstudio/shadcn-astro-zolt-landing-page-free"
   }
 }

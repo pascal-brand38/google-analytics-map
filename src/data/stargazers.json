@@ -618,5 +618,55 @@
     "starred_at": "2026-08-12T04:16:23Z",
     "repo": "astro-dev",
     "userLogin": "IdacIp"
+  },
+  {
+    "starred_at": "2026-08-22T19:38:06Z",
+    "repo": "astro-dev",
+    "userLogin": "giorgiolucca",
+    "userLocation": "Belo Horizonte",
+    "userLocationLatLng": {
+      "lat": "-19.9227318",
+      "lon": "-43.9450948"
+    }
+  },
+  {
+    "starred_at": "2026-08-26T22:32:31Z",
+    "repo": "astro-splide",
+    "userLogin": "giorgiolucca",
+    "userLocation": "Belo Horizonte",
+    "userLocationLatLng": {
+      "lat": "-19.9227318",
+      "lon": "-43.9450948"
+    }
+  },
+  {
+    "starred_at": "2026-09-10T14:47:12Z",
+    "repo": "astro-dev",
+    "userLogin": "franmartosr",
+    "userLocation": "Spain",
+    "userLocationLatLng": {
+      "lat": "39.3260685",
+      "lon": "-4.8379791"
+    }
+  },
+  {
+    "starred_at": "2026-09-11T08:13:24Z",
+    "repo": "astro-leaflet",
+    "userLogin": "farellfaiz",
+    "userLocation": "Indonesia",
+    "userLocationLatLng": {
+      "lat": "-2.4833826",
+      "lon": "117.8902853"
+    }
+  },
+  {
+    "starred_at": "2026-10-07T16:51:05Z",
+    "repo": "astro-leaflet",
+    "userLogin": "lgaitan",
+    "userLocation": "São Paulo, Brazil",
+    "userLocationLatLng": {
+      "lat": "-23.5506507",
+      "lon": "-46.6333824"
+    }
   }
 ]

@@ -9,6 +9,11 @@
     "lon": "18.9113983",
     "value": 1
   },
+  "6th of October City, Egypt": {
+    "lat": "29.9723458",
+    "lon": "30.9409205",
+    "value": 1
+  },
   "77799, Germany": {
     "lat": "48.4493600",
     "lon": "7.9722184",
@@ -42,7 +47,7 @@
   "Aalborg, Denmark": {
     "lat": "57.0462626",
     "lon": "9.9215263",
-    "value": 1
+    "value": 2
   },
   "Aarau, Switzerland": {
     "lat": "47.3927146",
@@ -77,12 +82,17 @@
   "Abu Dhabi, United Arab Emirates": {
     "lat": "24.4538352",
     "lon": "54.3774014",
+    "value": 2
+  },
+  "Abucay, Philippines": {
+    "lat": "14.7213146",
+    "lon": "120.5348704",
     "value": 1
   },
   "Accra, Ghana": {
     "lat": "5.5571096",
     "lon": "-0.2012376",
-    "value": 3
+    "value": 4
   },
   "Adachi City, Japan": {
     "lat": "35.7748726",
@@ -92,12 +102,12 @@
   "Addis Ababa, Ethiopia": {
     "lat": "9.0358287",
     "lon": "38.7524127",
-    "value": 1
+    "value": 2
   },
   "Adelaide, Australia": {
     "lat": "-34.9281805",
     "lon": "138.5999312",
-    "value": 1
+    "value": 2
   },
   "Agartala, India": {
     "lat": "23.8312377",
@@ -107,7 +117,7 @@
   "Agia Paraskevi, Greece": {
     "lat": "38.0066759",
     "lon": "23.8226942",
-    "value": 1
+    "value": 2
   },
   "Agios Ioannis Rentis, Greece": {
     "lat": "37.9674985",
@@ -127,7 +137,7 @@
   "Ahmedabad, India": {
     "lat": "23.0215374",
     "lon": "72.5800568",
-    "value": 5
+    "value": 6
   },
   "Aigle, Switzerland": {
     "lat": "46.3179006",
@@ -169,6 +179,21 @@
     "lon": "-73.7549680",
     "value": 1
   },
+  "Alcobendas, Spain": {
+    "lat": "40.5400082",
+    "lon": "-3.6358494",
+    "value": 1
+  },
+  "Alcorcon, Spain": {
+    "lat": "40.3492998",
+    "lon": "-3.8284295",
+    "value": 1
+  },
+  "Aldaia, Spain": {
+    "lat": "39.4600981",
+    "lon": "-0.4805803",
+    "value": 1
+  },
   "Alert Bay, Canada": {
     "lat": "50.5839094",
     "lon": "-126.9277241",
@@ -177,6 +202,11 @@
   "Alexandria, Egypt": {
     "lat": "31.1991806",
     "lon": "29.8951716",
+    "value": 1
+  },
+  "Algiers, Algeria": {
+    "lat": "36.7729333",
+    "lon": "3.0588445",
     "value": 1
   },
   "Alhaurin de la Torre, Spain": {
@@ -204,6 +234,11 @@
     "lon": "76.9457275",
     "value": 2
   },
+  "Alzira, Spain": {
+    "lat": "39.1512120",
+    "lon": "-0.4346556",
+    "value": 1
+  },
   "Amagasaki, Japan": {
     "lat": "34.7339783",
     "lon": "135.4064015",
@@ -219,10 +254,15 @@
     "lon": "-84.4279970",
     "value": 1
   },
+  "Amman, Jordan": {
+    "lat": "31.9515694",
+    "lon": "35.9239625",
+    "value": 1
+  },
   "Amstelveen, Netherlands": {
     "lat": "52.2862177",
     "lon": "4.8526493",
-    "value": 1
+    "value": 2
   },
   "Amsterdam, Netherlands": {
     "lat": "52.3730796",
@@ -244,6 +284,11 @@
     "lon": "-149.8948520",
     "value": 3
   },
+  "Andorf, Austria": {
+    "lat": "48.3729785",
+    "lon": "13.5783677",
+    "value": 1
+  },
   "Andrychow, Poland": {
     "lat": "49.8555791",
     "lon": "19.3436756",
@@ -259,6 +304,11 @@
     "lon": "-93.6050920",
     "value": 1
   },
+  "Antananarivo, Madagascar": {
+    "lat": "-18.9100122",
+    "lon": "47.5255809",
+    "value": 2
+  },
   "Antipolo, Philippines": {
     "lat": "14.5871972",
     "lon": "121.1759246",
@@ -267,7 +317,12 @@
   "Antwerp, Belgium": {
     "lat": "51.2211097",
     "lon": "4.3997081",
-    "value": 4
+    "value": 5
+  },
+  "Anzio, Italy": {
+    "lat": "41.4471008",
+    "lon": "12.6285618",
+    "value": 1
   },
   "Aparecida de Goiania, Brazil": {
     "lat": "-16.8226769",
@@ -309,10 +364,15 @@
     "lon": "-75.3427213",
     "value": 1
   },
+  "Arlington, United States": {
+    "lat": "32.7355816",
+    "lon": "-97.1071186",
+    "value": 1
+  },
   "Ashburn, United States": {
     "lat": "39.0297840",
     "lon": "-77.4744148",
-    "value": 5
+    "value": 7
   },
   "Ashford, United Kingdom": {
     "lat": "51.1485550",
@@ -334,6 +394,11 @@
     "lon": "-106.8235600",
     "value": 10
   },
+  "Astoria, United States": {
+    "lat": "46.1882007",
+    "lon": "-123.8319802",
+    "value": 1
+  },
   "Asuncion, Paraguay": {
     "lat": "-25.2800459",
     "lon": "-57.6343814",
@@ -342,17 +407,17 @@
   "Athens, Greece": {
     "lat": "37.9755648",
     "lon": "23.7348324",
-    "value": 5
+    "value": 6
   },
   "Atlanta, United States": {
     "lat": "33.7544657",
     "lon": "-84.3898151",
-    "value": 4
+    "value": 5
   },
   "Auckland, New Zealand": {
     "lat": "-36.8520950",
     "lon": "174.7631803",
-    "value": 8
+    "value": 9
   },
   "Augsburg, Germany": {
     "lat": "48.3690341",
@@ -362,7 +427,7 @@
   "Austin, United States": {
     "lat": "30.2711286",
     "lon": "-97.7436995",
-    "value": 2
+    "value": 3
   },
   "Australia": {
     "lat": "-24.7761086",
@@ -377,6 +442,11 @@
   "Avondale, United States": {
     "lat": "33.4355977",
     "lon": "-112.3496020",
+    "value": 1
+  },
+  "Ayer, United States": {
+    "lat": "42.5595807",
+    "lon": "-71.5882561",
     "value": 1
   },
   "Ba Ria, Vietnam": {
@@ -409,6 +479,11 @@
     "lon": "-6.9701115",
     "value": 1
   },
+  "Badalona, Spain": {
+    "lat": "41.4493539",
+    "lon": "2.2482540",
+    "value": 1
+  },
   "Bahawalpur, Pakistan": {
     "lat": "29.3946440",
     "lon": "71.6638747",
@@ -419,10 +494,15 @@
     "lon": "-62.2654871",
     "value": 1
   },
+  "Baku, Azerbaijan": {
+    "lat": "40.3755885",
+    "lon": "49.8328009",
+    "value": 1
+  },
   "Baltimore, United States": {
     "lat": "39.2908816",
     "lon": "-76.6107590",
-    "value": 2
+    "value": 4
   },
   "Bandar Lampung, Indonesia": {
     "lat": "-5.4460713",
@@ -432,7 +512,7 @@
   "Bandung, Indonesia": {
     "lat": "-6.9218457",
     "lon": "107.6070833",
-    "value": 8
+    "value": 12
   },
   "Bang Krathuek, Thailand": {
     "lat": "13.7648452",
@@ -442,12 +522,17 @@
   "Bangkok, Thailand": {
     "lat": "13.7524938",
     "lon": "100.4935089",
-    "value": 15
+    "value": 17
   },
   "Bangladesh": {
     "lat": "24.4769288",
     "lon": "90.2934413",
     "value": 4
+  },
+  "Bangued, Philippines": {
+    "lat": "17.5964869",
+    "lon": "120.6178500",
+    "value": 1
   },
   "Banguntapan, Indonesia": {
     "lat": "-7.8243669",
@@ -467,7 +552,7 @@
   "Barcelona, Spain": {
     "lat": "41.3825802",
     "lon": "2.1770730",
-    "value": 10
+    "value": 11
   },
   "Barendrecht, Netherlands": {
     "lat": "51.8519380",
@@ -504,6 +589,11 @@
     "lon": "28.5117849",
     "value": 1
   },
+  "Batam, Indonesia": {
+    "lat": "1.1030815",
+    "lon": "104.0383696",
+    "value": 1
+  },
   "Bath, United Kingdom": {
     "lat": "51.3813864",
     "lon": "-2.3596963",
@@ -512,7 +602,7 @@
   "Bath, United States": {
     "lat": "38.1245248",
     "lon": "-83.7249243",
-    "value": 4
+    "value": 5
   },
   "Bathurst, Australia": {
     "lat": "-33.4166378",
@@ -552,7 +642,7 @@
   "Beijing, China": {
     "lat": "40.1906320",
     "lon": "116.4121440",
-    "value": 1
+    "value": 4
   },
   "Beirut, Lebanon": {
     "lat": "33.8892265",
@@ -579,6 +669,11 @@
     "lon": "27.6971358",
     "value": 2
   },
+  "Belem, Brazil": {
+    "lat": "-1.4505600",
+    "lon": "-48.4682453",
+    "value": 1
+  },
   "Belen, United States": {
     "lat": "34.6627495",
     "lon": "-106.7762000",
@@ -592,7 +687,12 @@
   "Belgrade, Serbia": {
     "lat": "44.8178131",
     "lon": "20.4568974",
-    "value": 5
+    "value": 6
+  },
+  "Belgrano, Argentina": {
+    "lat": "-31.6376037",
+    "lon": "-60.6870912",
+    "value": 1
   },
   "Belleville, Canada": {
     "lat": "44.2436328",
@@ -602,12 +702,12 @@
   "Belo Horizonte, Brazil": {
     "lat": "-19.9227318",
     "lon": "-43.9450948",
-    "value": 2
+    "value": 3
   },
   "Bengaluru, India": {
     "lat": "12.9767936",
     "lon": "77.5900820",
-    "value": 9
+    "value": 12
   },
   "Benoni, South Africa": {
     "lat": "-26.1930356",
@@ -627,7 +727,12 @@
   "Berlin, Germany": {
     "lat": "52.5108850",
     "lon": "13.3989367",
-    "value": 24
+    "value": 25
+  },
+  "Bern, Switzerland": {
+    "lat": "46.9484742",
+    "lon": "7.4521749",
+    "value": 1
   },
   "Bersenbruck, Germany": {
     "lat": "52.5553293",
@@ -654,6 +759,11 @@
     "lon": "85.8394521",
     "value": 1
   },
+  "Bielsko-Biala, Poland": {
+    "lat": "49.8221180",
+    "lon": "19.0448936",
+    "value": 1
+  },
   "Bilbao, Spain": {
     "lat": "43.2630018",
     "lon": "-2.9350039",
@@ -667,16 +777,26 @@
   "Birkenhead, United Kingdom": {
     "lat": "53.3895177",
     "lon": "-3.0248007",
-    "value": 1
+    "value": 2
   },
   "Birmingham, United Kingdom": {
     "lat": "52.4796992",
     "lon": "-1.9026911",
-    "value": 5
+    "value": 8
   },
   "Birmingham, United States": {
     "lat": "33.5206824",
     "lon": "-86.8024326",
+    "value": 1
+  },
+  "Bisbee, United States": {
+    "lat": "31.4417165",
+    "lon": "-109.9159946",
+    "value": 2
+  },
+  "Black Forest, United States": {
+    "lat": "39.0140025",
+    "lon": "-104.7011400",
     "value": 1
   },
   "Blackburn, United Kingdom": {
@@ -707,7 +827,7 @@
   "Blue Ash, United States": {
     "lat": "39.2320073",
     "lon": "-84.3782817",
-    "value": 1
+    "value": 2
   },
   "Bluefield, United States": {
     "lat": "37.2698395",
@@ -727,7 +847,7 @@
   "Bogota, Colombia": {
     "lat": "4.6533815",
     "lon": "-74.0836331",
-    "value": 7
+    "value": 8
   },
   "Boise, United States": {
     "lat": "43.6166163",
@@ -752,6 +872,11 @@
   "Bountiful, United States": {
     "lat": "40.8894611",
     "lon": "-111.8804817",
+    "value": 1
+  },
+  "Bradenton, United States": {
+    "lat": "27.4989278",
+    "lon": "-82.5748194",
     "value": 1
   },
   "Brandys nad Labem-Stara Boleslav, Czechia": {
@@ -822,7 +947,7 @@
   "Brno, Czechia": {
     "lat": "49.1922443",
     "lon": "16.6113382",
-    "value": 5
+    "value": 6
   },
   "Brovary, Ukraine": {
     "lat": "50.5111168",
@@ -837,7 +962,7 @@
   "Brussels, Belgium": {
     "lat": "50.8465573",
     "lon": "4.3516970",
-    "value": 5
+    "value": 7
   },
   "Brzeziny, Poland": {
     "lat": "51.8006607",
@@ -847,17 +972,22 @@
   "Bucharest, Romania": {
     "lat": "44.4361414",
     "lon": "26.1027202",
-    "value": 3
+    "value": 5
   },
   "Budapest, Hungary": {
     "lat": "47.4813896",
     "lon": "19.1460941",
-    "value": 5
+    "value": 6
   },
   "Buenos Aires, Argentina": {
     "lat": "-34.6083696",
     "lon": "-58.4440583",
     "value": 8
+  },
+  "Buffalo, United States": {
+    "lat": "42.8864163",
+    "lon": "-78.8781493",
+    "value": 1
   },
   "Burgum, Netherlands": {
     "lat": "53.1954807",
@@ -872,6 +1002,11 @@
   "Bursa, Türkiye": {
     "lat": "39.9895878",
     "lon": "28.8944669",
+    "value": 2
+  },
+  "Burton upon Trent, United Kingdom": {
+    "lat": "52.8027420",
+    "lon": "-1.6299170",
     "value": 1
   },
   "Bury St Edmunds, United Kingdom": {
@@ -887,7 +1022,7 @@
   "Bydgoszcz, Poland": {
     "lat": "53.1219648",
     "lon": "18.0002529",
-    "value": 1
+    "value": 2
   },
   "Cabimas, Venezuela": {
     "lat": "10.3950750",
@@ -922,7 +1057,7 @@
   "Calgary, Canada": {
     "lat": "51.0456064",
     "lon": "-114.0575410",
-    "value": 4
+    "value": 6
   },
   "Cali, Colombia": {
     "lat": "3.4108435",
@@ -967,7 +1102,12 @@
   "Campinas, Brazil": {
     "lat": "-22.9056391",
     "lon": "-47.0595640",
-    "value": 2
+    "value": 3
+  },
+  "Campo Grande, Brazil": {
+    "lat": "-20.4640173",
+    "lon": "-54.6162947",
+    "value": 1
   },
   "Campobasso, Italy": {
     "lat": "41.7172648",
@@ -1059,6 +1199,11 @@
     "lon": "-48.9712817",
     "value": 1
   },
+  "Cava de' Tirreni, Italy": {
+    "lat": "40.7004616",
+    "lon": "14.7062633",
+    "value": 1
+  },
   "Cebu City, Philippines": {
     "lat": "10.2934946",
     "lon": "123.9018183",
@@ -1084,10 +1229,30 @@
     "lon": "79.5045475",
     "value": 1
   },
+  "Chapeco, Brazil": {
+    "lat": "-27.0922364",
+    "lon": "-52.6166878",
+    "value": 1
+  },
+  "Charleston, United States": {
+    "lat": "32.7884363",
+    "lon": "-79.9399309",
+    "value": 1
+  },
   "Charlotte, United States": {
     "lat": "35.2272086",
     "lon": "-80.8430827",
     "value": 2
+  },
+  "Charlottesville, United States": {
+    "lat": "38.0293060",
+    "lon": "-78.4766781",
+    "value": 1
+  },
+  "Chattogram, Bangladesh": {
+    "lat": "22.3337780",
+    "lon": "91.8344348",
+    "value": 1
   },
   "Chau Djoc, Vietnam": {
     "lat": "0",
@@ -1127,17 +1292,22 @@
   "Chengdu, China": {
     "lat": "30.6598670",
     "lon": "104.0633150",
-    "value": 5
+    "value": 7
   },
   "Chennai, India": {
     "lat": "13.0836939",
     "lon": "80.2701860",
-    "value": 6
+    "value": 8
   },
   "Cheorwon-gun, South Korea": {
     "lat": "38.1468023",
     "lon": "127.3133000",
     "value": 2
+  },
+  "Cherkasy, Ukraine": {
+    "lat": "49.1460165",
+    "lon": "31.2271744",
+    "value": 1
   },
   "Chester, United Kingdom": {
     "lat": "53.1908873",
@@ -1162,7 +1332,7 @@
   "Chicago, United States": {
     "lat": "41.8755616",
     "lon": "-87.6244212",
-    "value": 13
+    "value": 16
   },
   "Chico, United States": {
     "lat": "39.7284945",
@@ -1192,7 +1362,7 @@
   "China": {
     "lat": "35.0000663",
     "lon": "104.9999550",
-    "value": 62
+    "value": 69
   },
   "Chino, United States": {
     "lat": "34.0133561",
@@ -1202,7 +1372,7 @@
   "Chisinau, Moldova": {
     "lat": "47.0245117",
     "lon": "28.8322923",
-    "value": 1
+    "value": 2
   },
   "Chiyoda City, Japan": {
     "lat": "35.6941626",
@@ -1222,6 +1392,21 @@
   "Christchurch, New Zealand": {
     "lat": "-43.5309550",
     "lon": "172.6364343",
+    "value": 1
+  },
+  "Chuo City, Japan": {
+    "lat": "34.6685212",
+    "lon": "135.5024595",
+    "value": 1
+  },
+  "Chur, Switzerland": {
+    "lat": "46.8547470",
+    "lon": "9.5264904",
+    "value": 1
+  },
+  "Cihampelas, Indonesia": {
+    "lat": "-6.9255721",
+    "lon": "107.4796781",
     "value": 1
   },
   "Cikalong, Indonesia": {
@@ -1289,10 +1474,25 @@
     "lon": "-117.7197785",
     "value": 1
   },
+  "Clayton-le-Moors, United Kingdom": {
+    "lat": "53.7734032",
+    "lon": "-2.3892947",
+    "value": 1
+  },
   "Cleveland, United States": {
     "lat": "41.4996574",
     "lon": "-81.6936772",
     "value": 1
+  },
+  "Cloppenburg, Germany": {
+    "lat": "52.8461339",
+    "lon": "8.0438783",
+    "value": 1
+  },
+  "Cluj-Napoca, Romania": {
+    "lat": "46.7693790",
+    "lon": "23.5899542",
+    "value": 3
   },
   "Coeur d'Alene, United States": {
     "lat": "47.6742994",
@@ -1302,17 +1502,17 @@
   "Coimbatore, India": {
     "lat": "11.0018115",
     "lon": "76.9628425",
-    "value": 1
+    "value": 3
   },
   "Colina, Chile": {
     "lat": "-33.2024720",
     "lon": "-70.6749147",
-    "value": 1
+    "value": 2
   },
   "Cologne, Germany": {
     "lat": "50.9383610",
     "lon": "6.9599740",
-    "value": 3
+    "value": 6
   },
   "Colombia": {
     "lat": "4.0999170",
@@ -1347,6 +1547,11 @@
   "Conwy, United Kingdom": {
     "lat": "53.1460931",
     "lon": "-3.7599202",
+    "value": 1
+  },
+  "Cookeville, United States": {
+    "lat": "36.1623886",
+    "lon": "-85.4997057",
     "value": 1
   },
   "Copenhagen, Denmark": {
@@ -1407,7 +1612,7 @@
   "Coventry, United Kingdom": {
     "lat": "52.4081812",
     "lon": "-1.5104770",
-    "value": 1
+    "value": 2
   },
   "Covilha, Portugal": {
     "lat": "40.2804021",
@@ -1477,7 +1682,7 @@
   "Curitiba, Brazil": {
     "lat": "-25.4944375",
     "lon": "-49.2842710",
-    "value": 4
+    "value": 5
   },
   "Cutler Bay, United States": {
     "lat": "25.5783000",
@@ -1509,20 +1714,35 @@
     "lon": "128.6018000",
     "value": 1
   },
+  "Daejeon, South Korea": {
+    "lat": "36.3497007",
+    "lon": "127.3849016",
+    "value": 1
+  },
   "Dalat, Vietnam": {
     "lat": "11.9402416",
     "lon": "108.4375758",
     "value": 1
   },
+  "Dalian, China": {
+    "lat": "38.9130495",
+    "lon": "121.6098013",
+    "value": 1
+  },
   "Dallas, United States": {
     "lat": "32.7762719",
     "lon": "-96.7968559",
-    "value": 5
+    "value": 6
   },
   "Dalung, Indonesia": {
     "lat": "-8.6188557",
     "lon": "115.1704677",
     "value": 2
+  },
+  "Darica, Türkiye": {
+    "lat": "40.7914044",
+    "lon": "29.3919092",
+    "value": 1
   },
   "Daugavpils, Latvia": {
     "lat": "55.8712267",
@@ -1547,11 +1767,16 @@
   "De Lier, Netherlands": {
     "lat": "51.9751843",
     "lon": "4.2471322",
-    "value": 3
+    "value": 8
   },
   "Debrecen, Hungary": {
     "lat": "47.5313990",
     "lon": "21.6259782",
+    "value": 1
+  },
+  "Dehong Dai and Jingpo Autonomous Prefecture, China": {
+    "lat": "24.4363819",
+    "lon": "98.5850386",
     "value": 1
   },
   "Delafield, United States": {
@@ -1562,6 +1787,11 @@
   "Delaware, United States": {
     "lat": "38.6920451",
     "lon": "-75.4013315",
+    "value": 1
+  },
+  "Delft, Netherlands": {
+    "lat": "51.9994572",
+    "lon": "4.3627245",
     "value": 1
   },
   "Delhi, India": {
@@ -1582,17 +1812,17 @@
   "Denver, United States": {
     "lat": "39.7392364",
     "lon": "-104.9848620",
-    "value": 6
+    "value": 8
   },
   "Depok, Indonesia": {
     "lat": "-6.4071900",
     "lon": "106.8158371",
-    "value": 5
+    "value": 6
   },
   "Dhaka, Bangladesh": {
     "lat": "23.7643863",
     "lon": "90.3890144",
-    "value": 4
+    "value": 6
   },
   "Di An, Vietnam": {
     "lat": "10.9079223",
@@ -1644,6 +1874,11 @@
     "lon": "-4.4779021",
     "value": 1
   },
+  "Dover, United Kingdom": {
+    "lat": "51.1251275",
+    "lon": "1.3134228",
+    "value": 1
+  },
   "Drachten, Netherlands": {
     "lat": "53.1091111",
     "lon": "6.0948102",
@@ -1657,12 +1892,12 @@
   "Dronten, Netherlands": {
     "lat": "52.5236608",
     "lon": "5.7160381",
-    "value": 1
+    "value": 2
   },
   "Dubai, United Arab Emirates": {
     "lat": "25.0742823",
     "lon": "55.1885387",
-    "value": 5
+    "value": 6
   },
   "Dubendorf, Switzerland": {
     "lat": "47.3969942",
@@ -1672,7 +1907,12 @@
   "Dublin, Ireland": {
     "lat": "53.3493795",
     "lon": "-6.2605593",
-    "value": 7
+    "value": 8
+  },
+  "Dulles, United States": {
+    "lat": "38.9646244",
+    "lon": "-77.4463445",
+    "value": 1
   },
   "Dumfries, United Kingdom": {
     "lat": "55.0691831",
@@ -1684,6 +1924,11 @@
     "lon": "170.5035755",
     "value": 1
   },
+  "Dunoon, United Kingdom": {
+    "lat": "55.9481104",
+    "lon": "-4.9244868",
+    "value": 1
+  },
   "Durban North, South Africa": {
     "lat": "-29.7805560",
     "lon": "31.0358330",
@@ -1692,7 +1937,7 @@
   "Dusseldorf, Germany": {
     "lat": "51.2254018",
     "lon": "6.7763137",
-    "value": 3
+    "value": 5
   },
   "Dvur Kralove nad Labem, Czechia": {
     "lat": "50.4319898",
@@ -1744,6 +1989,11 @@
     "lon": "-116.9625260",
     "value": 1
   },
+  "El Esparragal, Spain": {
+    "lat": "38.0368187",
+    "lon": "-1.0782150",
+    "value": 1
+  },
   "Elizabethtown, United States": {
     "lat": "37.6939520",
     "lon": "-85.8591285",
@@ -1784,6 +2034,11 @@
     "lon": "11.0287364",
     "value": 1
   },
+  "Erlangen, Germany": {
+    "lat": "49.5891571",
+    "lon": "10.9812072",
+    "value": 1
+  },
   "Esch-sur-Alzette, Luxembourg": {
     "lat": "49.4959628",
     "lon": "5.9850306",
@@ -1814,9 +2069,24 @@
     "lon": "11.8832055",
     "value": 1
   },
+  "Fairfield, United States": {
+    "lat": "39.7886111",
+    "lon": "-82.6418883",
+    "value": 1
+  },
   "Faisalabad, Pakistan": {
     "lat": "31.4220558",
     "lon": "73.0923253",
+    "value": 1
+  },
+  "Fangchenggang, China": {
+    "lat": "21.8615000",
+    "lon": "108.0271898",
+    "value": 1
+  },
+  "Faridabad, India": {
+    "lat": "28.4031478",
+    "lon": "77.3105561",
     "value": 1
   },
   "Fes, Morocco": {
@@ -1847,7 +2117,7 @@
   "Florianopolis, Brazil": {
     "lat": "-27.5973002",
     "lon": "-48.5496098",
-    "value": 1
+    "value": 2
   },
   "Forchheim, Germany": {
     "lat": "49.7187319",
@@ -1879,15 +2149,25 @@
     "lon": "-86.6188420",
     "value": 1
   },
+  "Foshan, China": {
+    "lat": "23.0239788",
+    "lon": "113.1159558",
+    "value": 1
+  },
   "France": {
     "lat": "46.6033540",
     "lon": "1.8883335",
-    "value": 279
+    "value": 295
   },
   "Frankfurt am Main, Germany": {
     "lat": "50.1106444",
     "lon": "8.6820917",
-    "value": 16
+    "value": 20
+  },
+  "Frankfurt an der Oder, Germany": {
+    "lat": "52.3412273",
+    "lon": "14.5494520",
+    "value": 1
   },
   "Frankfurt, Germany": {
     "lat": "50.1106444",
@@ -1914,6 +2194,11 @@
     "lon": "-4.6233974",
     "value": 1
   },
+  "Fuenlabrada, Spain": {
+    "lat": "40.2824760",
+    "lon": "-3.7923422",
+    "value": 1
+  },
   "Fukuoka, Japan": {
     "lat": "33.6251241",
     "lon": "130.6180016",
@@ -1932,6 +2217,11 @@
   "Gahanna, United States": {
     "lat": "40.0195625",
     "lon": "-82.8791363",
+    "value": 1
+  },
+  "Gainesville, United States": {
+    "lat": "29.6519684",
+    "lon": "-82.3249846",
     "value": 1
   },
   "Galati, Romania": {
@@ -1957,7 +2247,7 @@
   "Gallarate, Italy": {
     "lat": "45.6598951",
     "lon": "8.7932013",
-    "value": 1
+    "value": 2
   },
   "Galveston, United States": {
     "lat": "29.3872254",
@@ -2017,7 +2307,7 @@
   "Germany": {
     "lat": "51.1638175",
     "lon": "10.4478313",
-    "value": 26
+    "value": 28
   },
   "Gersthofen, Germany": {
     "lat": "48.4248151",
@@ -2032,7 +2322,7 @@
   "Ghaziabad, India": {
     "lat": "28.7749966",
     "lon": "77.4586967",
-    "value": 2
+    "value": 3
   },
   "Gibraltar, Gibraltar": {
     "lat": "36.1285933",
@@ -2072,11 +2362,16 @@
   "Giza, Egypt": {
     "lat": "29.9870753",
     "lon": "31.2118063",
-    "value": 1
+    "value": 2
   },
   "Gizycko, Poland": {
     "lat": "54.0400920",
     "lon": "21.7713092",
+    "value": 1
+  },
+  "Gjovik, Norway": {
+    "lat": "60.8721617",
+    "lon": "10.5038864",
     "value": 1
   },
   "Gland, Switzerland": {
@@ -2087,12 +2382,17 @@
   "Glasgow, United Kingdom": {
     "lat": "55.8611550",
     "lon": "-4.2501687",
-    "value": 3
+    "value": 4
   },
   "Glenview, United States": {
     "lat": "42.0700662",
     "lon": "-87.8114044",
     "value": 2
+  },
+  "Gloucester, United Kingdom": {
+    "lat": "51.8653705",
+    "lon": "-2.2458192",
+    "value": 1
   },
   "Godean, Indonesia": {
     "lat": "-7.7674666",
@@ -2104,6 +2404,11 @@
     "lon": "-34.9959100",
     "value": 1
   },
+  "Gokul Shirgaon, India": {
+    "lat": "16.6435497",
+    "lon": "74.2908948",
+    "value": 1
+  },
   "Golcuk, Türkiye": {
     "lat": "40.7169247",
     "lon": "29.8195880",
@@ -2112,6 +2417,11 @@
   "Gold Coast, Australia": {
     "lat": "-28.0023731",
     "lon": "153.4145987",
+    "value": 1
+  },
+  "Golden Gate, United States": {
+    "lat": "37.8068588",
+    "lon": "-122.5023456",
     "value": 1
   },
   "Gostivar, North Macedonia": {
@@ -2157,7 +2467,7 @@
   "Greece": {
     "lat": "38.9953683",
     "lon": "21.9877132",
-    "value": 2
+    "value": 3
   },
   "Green Bay, United States": {
     "lat": "44.5126379",
@@ -2202,12 +2512,17 @@
   "Guangzhou, China": {
     "lat": "23.1301964",
     "lon": "113.2592945",
-    "value": 9
+    "value": 12
+  },
+  "Guatemala": {
+    "lat": "15.5855545",
+    "lon": "-90.3457590",
+    "value": 1
   },
   "Guatemala City, Guatemala": {
     "lat": "14.6416142",
     "lon": "-90.5132836",
-    "value": 2
+    "value": 3
   },
   "Guayana City, Venezuela": {
     "lat": "6.8134723",
@@ -2304,19 +2619,29 @@
     "lon": "-76.3442846",
     "value": 1
   },
+  "Hanam-si, South Korea": {
+    "lat": "37.5393019",
+    "lon": "127.2149406",
+    "value": 1
+  },
   "Hangzhou, China": {
     "lat": "30.2489634",
     "lon": "120.2052342",
-    "value": 4
+    "value": 8
   },
   "Hanoi, Vietnam": {
     "lat": "21.0283334",
     "lon": "105.8540410",
-    "value": 13
+    "value": 16
   },
   "Hanover, Germany": {
     "lat": "52.3744779",
     "lon": "9.7385532",
+    "value": 3
+  },
+  "Harare, Zimbabwe": {
+    "lat": "-17.8567035",
+    "lon": "31.0601584",
     "value": 1
   },
   "Haridwar, India": {
@@ -2404,6 +2729,11 @@
     "lon": "-92.2382464",
     "value": 1
   },
+  "Hermosa Beach, United States": {
+    "lat": "33.8637822",
+    "lon": "-118.3992143",
+    "value": 1
+  },
   "Hermosillo, Mexico": {
     "lat": "29.0948207",
     "lon": "-110.9692202",
@@ -2419,9 +2749,19 @@
     "lon": "11.1703947",
     "value": 1
   },
+  "Herve, Belgium": {
+    "lat": "50.6391600",
+    "lon": "5.7931012",
+    "value": 1
+  },
   "Heuchelheim, Germany": {
     "lat": "50.3674478",
     "lon": "8.8667269",
+    "value": 1
+  },
+  "Hicksville, United States": {
+    "lat": "40.7695303",
+    "lon": "-73.5293246",
     "value": 1
   },
   "Higashihiroshima, Japan": {
@@ -2467,12 +2807,12 @@
   "Hong Kong": {
     "lat": "22.3506270",
     "lon": "114.1849161",
-    "value": 12
+    "value": 13
   },
   "Hong Kong, Hong Kong": {
     "lat": "22.2793278",
     "lon": "114.1628131",
-    "value": 29
+    "value": 35
   },
   "Honolulu, United States": {
     "lat": "21.3045470",
@@ -2494,6 +2834,11 @@
     "lon": "-78.9453056",
     "value": 1
   },
+  "Horsham, United Kingdom": {
+    "lat": "51.0630273",
+    "lon": "-0.3295028",
+    "value": 1
+  },
   "Hortolandia, Brazil": {
     "lat": "-22.8620175",
     "lon": "-47.2164219",
@@ -2502,7 +2847,7 @@
   "Houston, United States": {
     "lat": "29.7589382",
     "lon": "-95.3676974",
-    "value": 3
+    "value": 5
   },
   "Howard City, United States": {
     "lat": "43.3955830",
@@ -2519,6 +2864,11 @@
     "lon": "23.8342648",
     "value": 1
   },
+  "Huelva, Spain": {
+    "lat": "37.2575874",
+    "lon": "-6.9484945",
+    "value": 1
+  },
   "Huesca, Spain": {
     "lat": "42.1360615",
     "lon": "-0.0298027",
@@ -2532,11 +2882,16 @@
   "Hyderabad, India": {
     "lat": "17.3605890",
     "lon": "78.4740613",
-    "value": 3
+    "value": 4
   },
   "IJmuiden, Netherlands": {
     "lat": "52.4574236",
     "lon": "4.6111981",
+    "value": 1
+  },
+  "Iasi, Romania": {
+    "lat": "47.1615598",
+    "lon": "27.5837814",
     "value": 1
   },
   "Ibarra, Ecuador": {
@@ -2554,9 +2909,24 @@
     "lon": "-112.0362800",
     "value": 1
   },
+  "Idaho Springs, United States": {
+    "lat": "39.7425969",
+    "lon": "-105.5136365",
+    "value": 1
+  },
+  "Ig, Slovenia": {
+    "lat": "45.9334992",
+    "lon": "14.5112066",
+    "value": 1
+  },
   "Iida, Japan": {
     "lat": "35.5147101",
     "lon": "137.8219519",
+    "value": 1
+  },
+  "Ili, China": {
+    "lat": "43.9138140",
+    "lon": "81.3271885",
     "value": 1
   },
   "Ilion, United States": {
@@ -2569,10 +2939,15 @@
     "lon": "93.9364419",
     "value": 1
   },
+  "Independence, United States": {
+    "lat": "39.0924792",
+    "lon": "-94.4137923",
+    "value": 1
+  },
   "India": {
     "lat": "22.3511148",
     "lon": "78.6677428",
-    "value": 7
+    "value": 10
   },
   "Indianapolis, United States": {
     "lat": "39.7683331",
@@ -2618,6 +2993,11 @@
     "lat": "33.6856969",
     "lon": "-117.8259810",
     "value": 5
+  },
+  "Ise, Japan": {
+    "lat": "34.4875944",
+    "lon": "136.7092334",
+    "value": 1
   },
   "Isfahan, Iran": {
     "lat": "32.6707877",
@@ -2667,17 +3047,22 @@
   "Jaipur, India": {
     "lat": "26.9154576",
     "lon": "75.8189817",
-    "value": 7
+    "value": 8
   },
   "Jakarta, Indonesia": {
     "lat": "-6.1754049",
     "lon": "106.8271680",
     "value": 22
   },
+  "Jamnagar, India": {
+    "lat": "22.4732415",
+    "lon": "70.0552102",
+    "value": 1
+  },
   "Japan": {
     "lat": "36.5748441",
     "lon": "139.2394179",
-    "value": 10
+    "value": 12
   },
   "Jashore, Bangladesh": {
     "lat": "23.1665256",
@@ -2704,6 +3089,16 @@
     "lon": "120.7510971",
     "value": 1
   },
+  "Jinan, China": {
+    "lat": "36.6519754",
+    "lon": "117.1138479",
+    "value": 2
+  },
+  "Joao Pessoa, Brazil": {
+    "lat": "-7.1215981",
+    "lon": "-34.8820280",
+    "value": 1
+  },
   "Johannesburg, South Africa": {
     "lat": "-26.2050000",
     "lon": "28.0497220",
@@ -2712,6 +3107,11 @@
   "Johnstone, United Kingdom": {
     "lat": "55.8365170",
     "lon": "-4.5122831",
+    "value": 1
+  },
+  "Joinville, Brazil": {
+    "lat": "-26.3044898",
+    "lon": "-48.8486726",
     "value": 1
   },
   "Jonkoping, Sweden": {
@@ -2804,6 +3204,11 @@
     "lon": "76.9619744",
     "value": 1
   },
+  "Kashihara, Japan": {
+    "lat": "34.5094067",
+    "lon": "135.7929550",
+    "value": 1
+  },
   "Kasihan, Indonesia": {
     "lat": "-7.8147201",
     "lon": "110.3335862",
@@ -2874,6 +3279,11 @@
     "lon": "28.2336325",
     "value": 1
   },
+  "Kennesaw, United States": {
+    "lat": "34.0234337",
+    "lon": "-84.6154897",
+    "value": 1
+  },
   "Kharkiv, Ukraine": {
     "lat": "49.9923181",
     "lon": "36.2310146",
@@ -2883,6 +3293,16 @@
     "lat": "55.8917293",
     "lon": "37.4396994",
     "value": 2
+  },
+  "Kiel, Germany": {
+    "lat": "54.3227085",
+    "lon": "10.1355550",
+    "value": 1
+  },
+  "Kielczow, Poland": {
+    "lat": "51.1398527",
+    "lon": "17.1790872",
+    "value": 1
   },
   "Kingston upon Hull, United Kingdom": {
     "lat": "53.7623863",
@@ -2927,7 +3347,7 @@
   "Kladno, Czechia": {
     "lat": "50.1478497",
     "lon": "14.1025379",
-    "value": 1
+    "value": 2
   },
   "Klagenfurt am Worthersee, Austria": {
     "lat": "46.6239430",
@@ -2937,6 +3357,11 @@
   "Klapanunggal, Indonesia": {
     "lat": "-6.4764819",
     "lon": "106.9612191",
+    "value": 1
+  },
+  "Knoxville, United States": {
+    "lat": "35.9603948",
+    "lon": "-83.9210261",
     "value": 1
   },
   "Kobe, Japan": {
@@ -2979,10 +3404,20 @@
     "lon": "139.5787343",
     "value": 1
   },
+  "Konigsbach-Stein, Germany": {
+    "lat": "48.9667977",
+    "lon": "8.6248341",
+    "value": 1
+  },
   "Konstanz, Germany": {
     "lat": "47.6592160",
     "lon": "9.1750718",
     "value": 2
+  },
+  "Koszalin, Poland": {
+    "lat": "54.2071799",
+    "lon": "16.2175411",
+    "value": 1
   },
   "Kota Kinabalu, Malaysia": {
     "lat": "5.9780066",
@@ -3009,6 +3444,11 @@
     "lon": "19.9971534",
     "value": 11
   },
+  "Krapkowice, Poland": {
+    "lat": "50.4747406",
+    "lon": "17.9670987",
+    "value": 1
+  },
   "Krasnodar, Russia": {
     "lat": "45.0351532",
     "lon": "38.9772396",
@@ -3027,7 +3467,7 @@
   "Kuala Lumpur, Malaysia": {
     "lat": "3.1526589",
     "lon": "101.7022205",
-    "value": 5
+    "value": 6
   },
   "Kulasekharapuram, India": {
     "lat": "9.0912416",
@@ -3044,6 +3484,11 @@
     "lon": "-1.6233086",
     "value": 1
   },
+  "Kuncice pod Ondrejnikem, Czechia": {
+    "lat": "49.5432079",
+    "lon": "18.2747022",
+    "value": 1
+  },
   "Kungsbacka, Sweden": {
     "lat": "57.4666670",
     "lon": "12.1666670",
@@ -3057,7 +3502,7 @@
   "Kyiv, Ukraine": {
     "lat": "50.4500336",
     "lon": "30.5241361",
-    "value": 10
+    "value": 12
   },
   "Kyrgyzstan": {
     "lat": "41.5089324",
@@ -3094,6 +3539,11 @@
     "lon": "-92.0178202",
     "value": 2
   },
+  "Ladera Ranch, United States": {
+    "lat": "33.5512250",
+    "lon": "-117.6442582",
+    "value": 1
+  },
   "Laem Chabang, Thailand": {
     "lat": "13.0883664",
     "lon": "100.9180778",
@@ -3102,7 +3552,7 @@
   "Lagos, Nigeria": {
     "lat": "6.4550575",
     "lon": "3.3941795",
-    "value": 2
+    "value": 4
   },
   "Lahore, Pakistan": {
     "lat": "31.5656822",
@@ -3154,10 +3604,15 @@
     "lon": "-115.1484131",
     "value": 5
   },
+  "Lauerz, Switzerland": {
+    "lat": "47.0323208",
+    "lon": "8.5848711",
+    "value": 1
+  },
   "Lausanne, Switzerland": {
     "lat": "46.5218269",
     "lon": "6.6327025",
-    "value": 2
+    "value": 4
   },
   "Lecce, Italy": {
     "lat": "40.1522173",
@@ -3179,6 +3634,11 @@
     "lon": "-77.5645607",
     "value": 1
   },
+  "Lehi, United States": {
+    "lat": "40.3881114",
+    "lon": "-111.8486019",
+    "value": 1
+  },
   "Leicester, United Kingdom": {
     "lat": "52.6362000",
     "lon": "-1.1331969",
@@ -3187,7 +3647,7 @@
   "Leipzig, Germany": {
     "lat": "51.3406321",
     "lon": "12.3747329",
-    "value": 3
+    "value": 4
   },
   "Leiria, Portugal": {
     "lat": "39.7437902",
@@ -3232,7 +3692,7 @@
   "Lhasa, China": {
     "lat": "29.6542054",
     "lon": "91.1173015",
-    "value": 1
+    "value": 2
   },
   "Liberty Hill, United States": {
     "lat": "30.6649119",
@@ -3257,6 +3717,11 @@
   "Lillerod, Denmark": {
     "lat": "55.8707776",
     "lon": "12.3556762",
+    "value": 1
+  },
+  "Lillestrom, Norway": {
+    "lat": "59.9155396",
+    "lon": "11.2170354",
     "value": 1
   },
   "Limassol, Cyprus": {
@@ -3284,6 +3749,11 @@
     "lon": "121.1642826",
     "value": 1
   },
+  "Liptovsky Mikulas, Slovakia": {
+    "lat": "49.0835785",
+    "lon": "19.6127850",
+    "value": 2
+  },
   "Lisbon, Portugal": {
     "lat": "38.7077507",
     "lon": "-9.1365919",
@@ -3294,14 +3764,29 @@
     "lon": "-6.0467170",
     "value": 1
   },
+  "Lithuania": {
+    "lat": "55.3500003",
+    "lon": "23.7499997",
+    "value": 1
+  },
   "Liverpool, United Kingdom": {
     "lat": "53.4071991",
     "lon": "-2.9916800",
-    "value": 1
+    "value": 3
   },
   "Ljubljana, Slovenia": {
     "lat": "46.0500268",
     "lon": "14.5069289",
+    "value": 2
+  },
+  "Lodi, Italy": {
+    "lat": "45.2613104",
+    "lon": "9.4916781",
+    "value": 1
+  },
+  "Lodz, Poland": {
+    "lat": "51.7728245",
+    "lon": "19.4784860",
     "value": 1
   },
   "Lomas de Zamora, Argentina": {
@@ -3322,7 +3807,7 @@
   "London, United Kingdom": {
     "lat": "51.4893335",
     "lon": "-0.1440551",
-    "value": 39
+    "value": 57
   },
   "Longmont, United States": {
     "lat": "40.1672117",
@@ -3332,7 +3817,7 @@
   "Los Angeles, United States": {
     "lat": "34.0536909",
     "lon": "-118.2427660",
-    "value": 17
+    "value": 20
   },
   "Los Banos, United States": {
     "lat": "37.0592253",
@@ -3342,6 +3827,11 @@
   "Los Hornos, Argentina": {
     "lat": "-34.9544461",
     "lon": "-57.9656981",
+    "value": 1
+  },
+  "Los Teques, Venezuela": {
+    "lat": "10.3437382",
+    "lon": "-67.0453091",
     "value": 1
   },
   "Losone, Switzerland": {
@@ -3367,11 +3857,26 @@
   "Lublin, Poland": {
     "lat": "51.2181945",
     "lon": "22.5546776",
-    "value": 6
+    "value": 7
   },
   "Lucerne, Switzerland": {
     "lat": "47.0505452",
     "lon": "8.3054682",
+    "value": 1
+  },
+  "Lucknow, India": {
+    "lat": "26.8381000",
+    "lon": "80.9346001",
+    "value": 1
+  },
+  "Ludhiana, India": {
+    "lat": "30.9090157",
+    "lon": "75.8516010",
+    "value": 1
+  },
+  "Ludinghausen, Germany": {
+    "lat": "51.7717757",
+    "lon": "7.4446390",
     "value": 1
   },
   "Lugano, Switzerland": {
@@ -3379,9 +3884,19 @@
     "lon": "8.9520281",
     "value": 2
   },
+  "Lujan de Cuyo, Argentina": {
+    "lat": "-33.1085238",
+    "lon": "-69.0129984",
+    "value": 1
+  },
   "Lukang Township, Taiwan": {
     "lat": "24.0550920",
     "lon": "120.4313410",
+    "value": 1
+  },
+  "Lund, Sweden": {
+    "lat": "55.7029296",
+    "lon": "13.1929449",
     "value": 1
   },
   "Luneburg, Germany": {
@@ -3402,7 +3917,7 @@
   "Lviv, Ukraine": {
     "lat": "49.8419520",
     "lon": "24.0315921",
-    "value": 3
+    "value": 4
   },
   "Maasland, Netherlands": {
     "lat": "51.9367248",
@@ -3427,7 +3942,7 @@
   "Madrid, Spain": {
     "lat": "40.4167047",
     "lon": "-3.7035825",
-    "value": 20
+    "value": 23
   },
   "Madurai, India": {
     "lat": "9.9261153",
@@ -3437,6 +3952,11 @@
   "Makati City, Philippines": {
     "lat": "14.5567949",
     "lon": "121.0211226",
+    "value": 1
+  },
+  "Malaga, Spain": {
+    "lat": "36.7647913",
+    "lon": "-4.4422005",
     "value": 1
   },
   "Malang, Indonesia": {
@@ -3457,7 +3977,7 @@
   "Malmo, Sweden": {
     "lat": "55.6052931",
     "lon": "13.0001566",
-    "value": 2
+    "value": 3
   },
   "Mammendorf, Germany": {
     "lat": "48.2093848",
@@ -3477,7 +3997,12 @@
   "Manchester, United Kingdom": {
     "lat": "53.4794892",
     "lon": "-2.2451148",
-    "value": 5
+    "value": 7
+  },
+  "Mandaluyong City, Philippines": {
+    "lat": "14.5774392",
+    "lon": "121.0338973",
+    "value": 1
   },
   "Manila, Philippines": {
     "lat": "14.5904492",
@@ -3492,7 +4017,7 @@
   "Manta, Ecuador": {
     "lat": "-1.0320064",
     "lon": "-80.8169311",
-    "value": 2
+    "value": 3
   },
   "Mantua, Italy": {
     "lat": "45.1692628",
@@ -3519,6 +4044,11 @@
     "lon": "-84.5496148",
     "value": 2
   },
+  "Markfield, United Kingdom": {
+    "lat": "52.6906353",
+    "lon": "-1.2858171",
+    "value": 1
+  },
   "Martinez, Argentina": {
     "lat": "-34.4939666",
     "lon": "-58.5103520",
@@ -3528,6 +4058,11 @@
     "lat": "30.7050290",
     "lon": "-99.2233284",
     "value": 2
+  },
+  "Mataram, Indonesia": {
+    "lat": "-8.5837726",
+    "lon": "116.1068500",
+    "value": 1
   },
   "Mataro, Spain": {
     "lat": "41.5398348",
@@ -3539,6 +4074,11 @@
     "lon": "-67.0953572",
     "value": 1
   },
+  "Mayen, Germany": {
+    "lat": "50.3283544",
+    "lon": "7.2215134",
+    "value": 1
+  },
   "Maynooth, Ireland": {
     "lat": "53.3830239",
     "lon": "-6.5922806",
@@ -3547,6 +4087,11 @@
   "McDonough, United States": {
     "lat": "40.4376858",
     "lon": "-90.6780272",
+    "value": 1
+  },
+  "McKinney, United States": {
+    "lat": "33.1976496",
+    "lon": "-96.6154471",
     "value": 1
   },
   "Meadowview, United States": {
@@ -3562,7 +4107,7 @@
   "Medellin, Colombia": {
     "lat": "6.2697324",
     "lon": "-75.6025597",
-    "value": 2
+    "value": 4
   },
   "Meerut, India": {
     "lat": "29.0018557",
@@ -3572,11 +4117,21 @@
   "Melbourne, Australia": {
     "lat": "-37.8142454",
     "lon": "144.9631732",
-    "value": 9
+    "value": 13
+  },
+  "Melbourne, United States": {
+    "lat": "28.0785034",
+    "lon": "-80.6077908",
+    "value": 1
   },
   "Melipilla, Chile": {
     "lat": "-33.6855134",
     "lon": "-71.2145796",
+    "value": 1
+  },
+  "Melissia, Greece": {
+    "lat": "38.0491855",
+    "lon": "23.8352653",
     "value": 1
   },
   "Memphis, United States": {
@@ -3593,6 +4148,11 @@
     "lat": "20.9670759",
     "lon": "-89.6237402",
     "value": 8
+  },
+  "Meridian, United States": {
+    "lat": "32.3643098",
+    "lon": "-88.7036560",
+    "value": 1
   },
   "Mertoyudan, Indonesia": {
     "lat": "-7.5108329",
@@ -3617,7 +4177,7 @@
   "Mexico City, Mexico": {
     "lat": "19.3207722",
     "lon": "-99.1514678",
-    "value": 12
+    "value": 13
   },
   "Miami, United States": {
     "lat": "25.7741728",
@@ -3639,14 +4199,24 @@
     "lon": "18.8539322",
     "value": 1
   },
+  "Milagro, Ecuador": {
+    "lat": "-2.1179635",
+    "lon": "-79.5552042",
+    "value": 1
+  },
   "Milan, Italy": {
     "lat": "45.4641943",
     "lon": "9.1896346",
-    "value": 11
+    "value": 14
   },
   "Milton Keynes, United Kingdom": {
     "lat": "52.0406502",
     "lon": "-0.7594092",
+    "value": 1
+  },
+  "Milton, Canada": {
+    "lat": "43.5136710",
+    "lon": "-79.8828170",
     "value": 1
   },
   "Minami-Alps, Japan": {
@@ -3657,7 +4227,7 @@
   "Minato City, Japan": {
     "lat": "34.4819051",
     "lon": "133.3812021",
-    "value": 8
+    "value": 9
   },
   "Minneapolis, United States": {
     "lat": "44.9772995",
@@ -3669,10 +4239,15 @@
     "lon": "-101.2962730",
     "value": 1
   },
+  "Minsk Mazowiecki, Poland": {
+    "lat": "52.1812046",
+    "lon": "21.5587372",
+    "value": 1
+  },
   "Minsk, Belarus": {
     "lat": "53.9024716",
     "lon": "27.5618225",
-    "value": 6
+    "value": 7
   },
   "Mirandopolis, Brazil": {
     "lat": "-21.1328313",
@@ -3699,6 +4274,11 @@
     "lon": "30.3429838",
     "value": 2
   },
+  "Moldova": {
+    "lat": "47.2879608",
+    "lon": "28.5670941",
+    "value": 1
+  },
   "Molina de Segura, Spain": {
     "lat": "38.0572339",
     "lon": "-1.2095298",
@@ -3722,12 +4302,12 @@
   "Montevideo, Uruguay": {
     "lat": "-34.9058916",
     "lon": "-56.1913095",
-    "value": 4
+    "value": 5
   },
   "Montreal, Canada": {
     "lat": "45.5031824",
     "lon": "-73.5698065",
-    "value": 4
+    "value": 5
   },
   "Mooresville, United States": {
     "lat": "35.5848596",
@@ -3752,7 +4332,7 @@
   "Moscow, Russia": {
     "lat": "55.6255780",
     "lon": "37.6063916",
-    "value": 18
+    "value": 27
   },
   "Moses Lake, United States": {
     "lat": "47.1301417",
@@ -3779,6 +4359,11 @@
     "lon": "-94.9694007",
     "value": 2
   },
+  "Mount Vernon, United States": {
+    "lat": "40.9125085",
+    "lon": "-73.8386504",
+    "value": 1
+  },
   "Mozambique": {
     "lat": "-19.3022330",
     "lon": "34.9144977",
@@ -3794,15 +4379,20 @@
     "lon": "100.6083905",
     "value": 2
   },
+  "Mukilteo, United States": {
+    "lat": "47.9474034",
+    "lon": "-122.3036992",
+    "value": 1
+  },
   "Mumbai, India": {
     "lat": "19.0549990",
     "lon": "72.8692035",
-    "value": 12
+    "value": 15
   },
   "Munich, Germany": {
     "lat": "48.1371079",
     "lon": "11.5753822",
-    "value": 4
+    "value": 6
   },
   "Municipal of Tuam, Ireland": {
     "lat": "0",
@@ -3822,7 +4412,7 @@
   "Munster, Germany": {
     "lat": "51.9625101",
     "lon": "7.6251879",
-    "value": 2
+    "value": 3
   },
   "Murcia, Spain": {
     "lat": "37.9923795",
@@ -3872,7 +4462,7 @@
   "Nairobi, Kenya": {
     "lat": "-1.3026148",
     "lon": "36.8288420",
-    "value": 6
+    "value": 9
   },
   "Naju-si, South Korea": {
     "lat": "35.0158859",
@@ -3889,9 +4479,24 @@
     "lon": "72.8194857",
     "value": 1
   },
+  "Namur, Belgium": {
+    "lat": "50.4665284",
+    "lon": "4.8661892",
+    "value": 1
+  },
+  "Nanjing, China": {
+    "lat": "32.0438284",
+    "lon": "118.7788631",
+    "value": 1
+  },
   "Nantucket, United States": {
     "lat": "41.2844408",
     "lon": "-70.0984200",
+    "value": 1
+  },
+  "Nantwich, United Kingdom": {
+    "lat": "53.0671376",
+    "lon": "-2.5221184",
     "value": 1
   },
   "Naperville, United States": {
@@ -3904,10 +4509,15 @@
     "lon": "14.2487679",
     "value": 1
   },
+  "Narmadapuram, India": {
+    "lat": "22.6002833",
+    "lon": "77.9269848",
+    "value": 1
+  },
   "Nashville, United States": {
     "lat": "36.1622767",
     "lon": "-86.7742984",
-    "value": 1
+    "value": 2
   },
   "Naucalpan de Juarez, Mexico": {
     "lat": "19.4788356",
@@ -3927,7 +4537,7 @@
   "Nerima City, Japan": {
     "lat": "35.7357808",
     "lon": "139.6521325",
-    "value": 2
+    "value": 3
   },
   "Netherlands": {
     "lat": "52.2434979",
@@ -3962,7 +4572,7 @@
   "New Orleans, United States": {
     "lat": "29.9561422",
     "lon": "-90.0733934",
-    "value": 1
+    "value": 2
   },
   "New Town, India": {
     "lat": "22.5882834",
@@ -3972,12 +4582,17 @@
   "New York, United States": {
     "lat": "40.7127281",
     "lon": "-74.0060152",
-    "value": 17
+    "value": 24
+  },
+  "New Zealand": {
+    "lat": "-41.5000831",
+    "lon": "172.8344077",
+    "value": 1
   },
   "Newark, United States": {
     "lat": "40.7356570",
     "lon": "-74.1723667",
-    "value": 4
+    "value": 5
   },
   "Newcastle upon Tyne, United Kingdom": {
     "lat": "54.9738474",
@@ -4022,7 +4637,12 @@
   "Nijmegen, Netherlands": {
     "lat": "51.8474946",
     "lon": "5.8637771",
-    "value": 2
+    "value": 3
+  },
+  "Ningbo, China": {
+    "lat": "29.8719603",
+    "lon": "121.5499635",
+    "value": 1
   },
   "Nishinomiya, Japan": {
     "lat": "34.7377745",
@@ -4037,7 +4657,12 @@
   "Nizhny Novgorod, Russia": {
     "lat": "56.2769292",
     "lon": "43.9212981",
-    "value": 1
+    "value": 2
+  },
+  "Nonthaburi, Thailand": {
+    "lat": "13.8610918",
+    "lon": "100.3456772",
+    "value": 2
   },
   "Nootdorp, Netherlands": {
     "lat": "52.0426094",
@@ -4059,9 +4684,19 @@
     "lon": "-74.0120840",
     "value": 1
   },
+  "North Dumdum, India": {
+    "lat": "22.6660837",
+    "lon": "88.4211986",
+    "value": 1
+  },
   "North Kingstown, United States": {
     "lat": "41.5514283",
     "lon": "-71.4693875",
+    "value": 1
+  },
+  "Northampton, United Kingdom": {
+    "lat": "52.2343297",
+    "lon": "-0.9028043",
     "value": 1
   },
   "Norwalk, United States": {
@@ -4099,6 +4734,16 @@
     "lon": "82.9226887",
     "value": 2
   },
+  "Novy Bor, Czechia": {
+    "lat": "50.7578780",
+    "lon": "14.5554953",
+    "value": 1
+  },
+  "Nozha 2, Egypt": {
+    "lat": "30.0631131",
+    "lon": "31.2681842",
+    "value": 1
+  },
   "Nuestra Senora de La Paz, Bolivia": {
     "lat": "-16.4955455",
     "lon": "-68.1336229",
@@ -4134,6 +4779,11 @@
     "lon": "-75.0847659",
     "value": 1
   },
+  "Odawara, Japan": {
+    "lat": "35.2645301",
+    "lon": "139.1522460",
+    "value": 2
+  },
   "Odense, Denmark": {
     "lat": "55.3997225",
     "lon": "10.3852104",
@@ -4143,6 +4793,11 @@
     "lat": "46.4843023",
     "lon": "30.7322878",
     "value": 9
+  },
+  "Odintsovo, Russia": {
+    "lat": "55.6782230",
+    "lon": "37.2668096",
+    "value": 1
   },
   "Ogaki, Japan": {
     "lat": "35.3671141",
@@ -4194,6 +4849,11 @@
     "lon": "21.9285231",
     "value": 1
   },
+  "Orenburg, Russia": {
+    "lat": "51.7671248",
+    "lon": "55.0978517",
+    "value": 1
+  },
   "Orizaba, Mexico": {
     "lat": "18.8497366",
     "lon": "-97.1060062",
@@ -4217,7 +4877,7 @@
   "Oslo, Norway": {
     "lat": "59.9133301",
     "lon": "10.7389701",
-    "value": 3
+    "value": 5
   },
   "Osnabruck, Germany": {
     "lat": "52.2719595",
@@ -4243,6 +4903,11 @@
     "lat": "45.4208777",
     "lon": "-75.6901106",
     "value": 3
+  },
+  "Ouderkerk aan de Amstel, Netherlands": {
+    "lat": "52.2968417",
+    "lon": "4.9042702",
+    "value": 1
   },
   "Paco do Lumiar, Brazil": {
     "lat": "-2.5329055",
@@ -4304,6 +4969,11 @@
     "lon": "76.9771675",
     "value": 1
   },
+  "Pantelimon, Romania": {
+    "lat": "44.5945509",
+    "lon": "28.3366213",
+    "value": 1
+  },
   "Paracuellos de Jarama, Spain": {
     "lat": "40.5048527",
     "lon": "-3.5317621",
@@ -4322,6 +4992,11 @@
   "Paranagua, Brazil": {
     "lat": "-25.5148822",
     "lon": "-48.5226695",
+    "value": 1
+  },
+  "Paranaque, Philippines": {
+    "lat": "14.5008116",
+    "lon": "120.9915327",
     "value": 1
   },
   "Parkes, Australia": {
@@ -4347,7 +5022,7 @@
   "Patna, India": {
     "lat": "25.6093239",
     "lon": "85.1235252",
-    "value": 1
+    "value": 2
   },
   "Patzcuaro, Mexico": {
     "lat": "19.5018440",
@@ -4359,9 +5034,19 @@
     "lon": "75.1952774",
     "value": 1
   },
+  "Peachtree City, United States": {
+    "lat": "33.3975472",
+    "lon": "-84.5898256",
+    "value": 1
+  },
   "Pegau, Germany": {
     "lat": "51.1667169",
     "lon": "12.2554530",
+    "value": 1
+  },
+  "Peissenberg, Germany": {
+    "lat": "47.7996665",
+    "lon": "11.0655229",
     "value": 1
   },
   "Pekalongan, Indonesia": {
@@ -4402,12 +5087,12 @@
   "Perth, Australia": {
     "lat": "-31.9558967",
     "lon": "115.8605784",
-    "value": 4
+    "value": 6
   },
   "Peru": {
     "lat": "-6.8699697",
     "lon": "-75.0458515",
-    "value": 19
+    "value": 26
   },
   "Pescara, Italy": {
     "lat": "42.3102619",
@@ -4447,12 +5132,12 @@
   "Philadelphia, United States": {
     "lat": "39.9527237",
     "lon": "-75.1635262",
-    "value": 7
+    "value": 8
   },
   "Philippines": {
     "lat": "12.7503486",
     "lon": "122.7312101",
-    "value": 1
+    "value": 3
   },
   "Phillipsburg, United States": {
     "lat": "39.7561210",
@@ -4462,7 +5147,12 @@
   "Phnom Penh, Cambodia": {
     "lat": "11.5730391",
     "lon": "104.8578070",
-    "value": 2
+    "value": 3
+  },
+  "Phoenix, South Africa": {
+    "lat": "-29.7015560",
+    "lon": "31.0072200",
+    "value": 1
   },
   "Phoenix, United States": {
     "lat": "33.4484367",
@@ -4507,7 +5197,7 @@
   "Pittsburgh, United States": {
     "lat": "40.4416941",
     "lon": "-79.9900861",
-    "value": 1
+    "value": 2
   },
   "Playa del Carmen, Mexico": {
     "lat": "20.6308643",
@@ -4592,7 +5282,7 @@
   "Portland, United States": {
     "lat": "45.5202471",
     "lon": "-122.6741940",
-    "value": 3
+    "value": 7
   },
   "Portlaoise, Ireland": {
     "lat": "53.0340093",
@@ -4627,7 +5317,7 @@
   "Prague, Czechia": {
     "lat": "50.0596288",
     "lon": "14.4464593",
-    "value": 15
+    "value": 18
   },
   "Praia Grande, Brazil": {
     "lat": "-24.0089790",
@@ -4682,7 +5372,7 @@
   "Pune, India": {
     "lat": "18.5213738",
     "lon": "73.8545071",
-    "value": 5
+    "value": 12
   },
   "Puno, Peru": {
     "lat": "-15.0000000",
@@ -4699,9 +5389,19 @@
     "lon": "-68.3691611",
     "value": 1
   },
+  "Punta del Este, Uruguay": {
+    "lat": "-34.9632342",
+    "lon": "-54.9439981",
+    "value": 1
+  },
   "Pyin Oo Lwin, Myanmar (Burma)": {
     "lat": "22.0331367",
     "lon": "96.4667341",
+    "value": 1
+  },
+  "Qingdao, China": {
+    "lat": "36.0663249",
+    "lon": "120.3777659",
     "value": 1
   },
   "Quartu Sant'Elena, Italy": {
@@ -4789,9 +5489,19 @@
     "lon": "28.0020276",
     "value": 1
   },
+  "Randers, Denmark": {
+    "lat": "56.4355428",
+    "lon": "10.0425957",
+    "value": 1
+  },
   "Rangpur, Bangladesh": {
     "lat": "25.6376135",
     "lon": "89.0826381",
+    "value": 1
+  },
+  "Ras Al Khaleej, Egypt": {
+    "lat": "0",
+    "lon": "0",
     "value": 1
   },
   "Raska, Serbia": {
@@ -4807,6 +5517,16 @@
   "Recife, Brazil": {
     "lat": "-8.0584933",
     "lon": "-34.8848193",
+    "value": 1
+  },
+  "Red Oak, United States": {
+    "lat": "41.0095189",
+    "lon": "-95.2282470",
+    "value": 3
+  },
+  "Redmond, United States": {
+    "lat": "47.6694141",
+    "lon": "-122.1238767",
     "value": 1
   },
   "Reedley, United States": {
@@ -4834,6 +5554,11 @@
     "lon": "-59.1932003",
     "value": 2
   },
+  "Reston, United States": {
+    "lat": "38.9532820",
+    "lon": "-77.3464516",
+    "value": 2
+  },
   "Reutlingen, Germany": {
     "lat": "48.4919508",
     "lon": "9.2114144",
@@ -4844,6 +5569,16 @@
     "lon": "-21.9422367",
     "value": 1
   },
+  "Rezina, Moldova": {
+    "lat": "47.7489209",
+    "lon": "28.9565739",
+    "value": 1
+  },
+  "Rheinbach, Germany": {
+    "lat": "50.6256808",
+    "lon": "6.9491436",
+    "value": 1
+  },
   "Richmond, Canada": {
     "lat": "49.1631680",
     "lon": "-123.1374140",
@@ -4852,7 +5587,7 @@
   "Riga, Latvia": {
     "lat": "56.9493977",
     "lon": "24.1051846",
-    "value": 4
+    "value": 6
   },
   "Rijeka, Croatia": {
     "lat": "45.3267976",
@@ -4872,7 +5607,7 @@
   "Rivne, Ukraine": {
     "lat": "51.2074112",
     "lon": "26.5208033",
-    "value": 1
+    "value": 2
   },
   "Riyadh, Saudi Arabia": {
     "lat": "23.3333330",
@@ -4902,7 +5637,7 @@
   "Rome, Italy": {
     "lat": "41.8933203",
     "lon": "12.4829321",
-    "value": 6
+    "value": 7
   },
   "Rondonopolis, Brazil": {
     "lat": "-16.4603533",
@@ -4917,7 +5652,7 @@
   "Rosemount, United States": {
     "lat": "44.7391873",
     "lon": "-93.1261100",
-    "value": 1
+    "value": 2
   },
   "Rostov-on-Don, Russia": {
     "lat": "47.2610441",
@@ -4984,15 +5719,25 @@
     "lon": "-121.4938950",
     "value": 1
   },
+  "Saga, Japan": {
+    "lat": "33.2185408",
+    "lon": "130.1296585",
+    "value": 1
+  },
   "Sagamihara, Japan": {
     "lat": "35.5714621",
     "lon": "139.3731052",
     "value": 1
   },
+  "Saharanpur, India": {
+    "lat": "29.9856799",
+    "lon": "77.5040646",
+    "value": 1
+  },
   "Saint Petersburg, Russia": {
     "lat": "59.9606739",
     "lon": "30.1586551",
-    "value": 4
+    "value": 7
   },
   "Saint-Philippe, Canada": {
     "lat": "45.3583776",
@@ -5019,6 +5764,11 @@
     "lon": "24.3545214",
     "value": 1
   },
+  "Salem, United States": {
+    "lat": "44.9391565",
+    "lon": "-123.0331210",
+    "value": 1
+  },
   "Salina, United States": {
     "lat": "38.8402805",
     "lon": "-97.6114237",
@@ -5028,6 +5778,11 @@
     "lat": "40.7596198",
     "lon": "-111.8867970",
     "value": 4
+  },
+  "Salvador, Brazil": {
+    "lat": "-12.9822499",
+    "lon": "-38.4812772",
+    "value": 1
   },
   "Salzburg, Austria": {
     "lat": "47.7981346",
@@ -5039,14 +5794,24 @@
     "lon": "117.1393089",
     "value": 1
   },
+  "Samsula-Spruce Creek, United States": {
+    "lat": "29.0529960",
+    "lon": "-81.0622035",
+    "value": 1
+  },
   "Samsun, Türkiye": {
     "lat": "41.2303557",
     "lon": "35.9683338",
-    "value": 2
+    "value": 3
   },
   "San Angelo, United States": {
     "lat": "31.4649685",
     "lon": "-100.4405094",
+    "value": 1
+  },
+  "San Antonio, United States": {
+    "lat": "29.4246002",
+    "lon": "-98.4951405",
     "value": 1
   },
   "San Bernardo, Chile": {
@@ -5074,6 +5839,11 @@
     "lon": "-117.1627720",
     "value": 3
   },
+  "San Francisco, United States": {
+    "lat": "37.7879363",
+    "lon": "-122.4075201",
+    "value": 2
+  },
   "San Jacinto, United States": {
     "lat": "30.5083577",
     "lon": "-95.1902362",
@@ -5088,6 +5858,11 @@
     "lat": "37.3361663",
     "lon": "-121.8905910",
     "value": 11
+  },
+  "San Luis de la Paz, Mexico": {
+    "lat": "21.3808525",
+    "lon": "-100.4818037",
+    "value": 1
   },
   "San Miguel de Tucuman, Argentina": {
     "lat": "-26.8303703",
@@ -5112,7 +5887,7 @@
   "Sanchong, Taiwan": {
     "lat": "25.0614860",
     "lon": "121.4881020",
-    "value": 2
+    "value": 3
   },
   "Sandton, South Africa": {
     "lat": "-26.1045525",
@@ -5134,10 +5909,15 @@
     "lon": "7.7748827",
     "value": 1
   },
+  "Santa Barbara, United States": {
+    "lat": "34.4221319",
+    "lon": "-119.7026670",
+    "value": 1
+  },
   "Santa Clara, United States": {
     "lat": "37.3541132",
     "lon": "-121.9551740",
-    "value": 1
+    "value": 12
   },
   "Santa Coloma de Gramenet, Spain": {
     "lat": "41.4515626",
@@ -5172,7 +5952,7 @@
   "Santiago, Chile": {
     "lat": "-33.4377756",
     "lon": "-70.6504502",
-    "value": 8
+    "value": 10
   },
   "Sao Luis, Brazil": {
     "lat": "-2.5295265",
@@ -5182,17 +5962,22 @@
   "Sao Paulo, Brazil": {
     "lat": "-23.5506507",
     "lon": "-46.6333824",
-    "value": 10
+    "value": 13
   },
   "Sapporo, Japan": {
     "lat": "43.0619360",
     "lon": "141.3542924",
-    "value": 5
+    "value": 7
   },
   "Sarajevo, Bosnia and Herzegovina": {
     "lat": "43.8570713",
     "lon": "18.4126147",
-    "value": 3
+    "value": 4
+  },
+  "Saratov, Russia": {
+    "lat": "51.5300180",
+    "lon": "46.0346830",
+    "value": 1
   },
   "Sassari, Italy": {
     "lat": "40.7234746",
@@ -5212,7 +5997,7 @@
   "Scarborough, United Kingdom": {
     "lat": "54.2820009",
     "lon": "-0.4011868",
-    "value": 1
+    "value": 2
   },
   "Schaffhausen, Switzerland": {
     "lat": "47.6960491",
@@ -5254,10 +6039,15 @@
     "lon": "-103.6627088",
     "value": 1
   },
+  "Scunthorpe, United Kingdom": {
+    "lat": "53.5922488",
+    "lon": "-0.6450841",
+    "value": 1
+  },
   "SeaTac, United States": {
     "lat": "47.4449086",
     "lon": "-122.2830840",
-    "value": 1
+    "value": 2
   },
   "Seaside, United States": {
     "lat": "36.6259300",
@@ -5269,15 +6059,20 @@
     "lon": "-122.3300620",
     "value": 6
   },
+  "Sedona, United States": {
+    "lat": "34.8688613",
+    "lon": "-111.7614394",
+    "value": 1
+  },
   "Semarang, Indonesia": {
     "lat": "-6.9903988",
     "lon": "110.4229104",
-    "value": 2
+    "value": 4
   },
   "Sendai, Japan": {
     "lat": "38.2677554",
     "lon": "140.8691498",
-    "value": 1
+    "value": 2
   },
   "Senegal": {
     "lat": "14.4750607",
@@ -5297,7 +6092,7 @@
   "Seoul, South Korea": {
     "lat": "37.5666791",
     "lon": "126.9782914",
-    "value": 6
+    "value": 7
   },
   "Serbia": {
     "lat": "44.0243229",
@@ -5332,7 +6127,7 @@
   "Shanghai, China": {
     "lat": "31.2312707",
     "lon": "121.4700152",
-    "value": 11
+    "value": 14
   },
   "Shangqiu, China": {
     "lat": "34.4168215",
@@ -5344,15 +6139,25 @@
     "lon": "56.2536044",
     "value": 1
   },
+  "Shawbury, United Kingdom": {
+    "lat": "52.7875181",
+    "lon": "-2.6554872",
+    "value": 1
+  },
   "Shenyang, China": {
     "lat": "41.8026095",
     "lon": "123.4279105",
-    "value": 2
+    "value": 3
   },
   "Shenzhen, China": {
     "lat": "22.5445741",
     "lon": "114.0545429",
-    "value": 12
+    "value": 18
+  },
+  "Sherbrooke, Canada": {
+    "lat": "45.4032710",
+    "lon": "-71.8890380",
+    "value": 1
   },
   "Shibuya, Japan": {
     "lat": "35.6636760",
@@ -5367,12 +6172,12 @@
   "Shinagawa City, Japan": {
     "lat": "35.6092112",
     "lon": "139.7301980",
-    "value": 3
+    "value": 5
   },
   "Shinjuku City, Japan": {
     "lat": "35.6938602",
     "lon": "139.7034472",
-    "value": 4
+    "value": 7
   },
   "Short Pump, United States": {
     "lat": "37.6596065",
@@ -5384,6 +6189,11 @@
     "lon": "101.5341413",
     "value": 1
   },
+  "Sibiu, Romania": {
+    "lat": "45.7973912",
+    "lon": "24.1519202",
+    "value": 1
+  },
   "Sidney, United States": {
     "lat": "40.7473867",
     "lon": "-95.6468803",
@@ -5392,17 +6202,17 @@
   "Sidoarjo, Indonesia": {
     "lat": "-7.4559741",
     "lon": "112.6608877",
-    "value": 1
+    "value": 2
   },
   "Singapore": {
     "lat": "1.3571070",
     "lon": "103.8194992",
-    "value": 29
+    "value": 38
   },
   "Singapore, Singapore": {
     "lat": "1.3571070",
     "lon": "103.8194992",
-    "value": 189
+    "value": 221
   },
   "Singen, Germany": {
     "lat": "47.7617515",
@@ -5434,6 +6244,11 @@
     "lon": "21.4319213",
     "value": 2
   },
+  "Sleepy Hollow, United States": {
+    "lat": "41.0856520",
+    "lon": "-73.8584684",
+    "value": 1
+  },
   "Slovakia": {
     "lat": "48.7411522",
     "lon": "19.4528646",
@@ -5457,7 +6272,7 @@
   "Sofia, Bulgaria": {
     "lat": "42.6977028",
     "lon": "23.3217359",
-    "value": 8
+    "value": 10
   },
   "Sofiivska Borschahivka, Ukraine": {
     "lat": "50.4045888",
@@ -5477,6 +6292,11 @@
   "Soma, Türkiye": {
     "lat": "39.1987193",
     "lon": "27.6241754",
+    "value": 1
+  },
+  "Somerville, United States": {
+    "lat": "42.3875968",
+    "lon": "-71.0994968",
     "value": 1
   },
   "Sonipat, India": {
@@ -5517,12 +6337,12 @@
   "Spain": {
     "lat": "39.3260685",
     "lon": "-4.8379791",
-    "value": 24
+    "value": 27
   },
   "Spartanburg, United States": {
     "lat": "34.9498007",
     "lon": "-81.9320157",
-    "value": 4
+    "value": 5
   },
   "Spring Hill, United States": {
     "lat": "41.4117626",
@@ -5549,9 +6369,19 @@
     "lon": "-82.8890965",
     "value": 1
   },
+  "St. Gallen, Switzerland": {
+    "lat": "47.4256180",
+    "lon": "9.3762397",
+    "value": 1
+  },
   "St. Petersburg, United States": {
     "lat": "27.7712264",
     "lon": "-82.6340259",
+    "value": 1
+  },
+  "Stadtlohn, Germany": {
+    "lat": "51.9928346",
+    "lon": "6.9173072",
     "value": 1
   },
   "Stalowa Wola, Poland": {
@@ -5562,6 +6392,11 @@
   "Starnberg, Germany": {
     "lat": "47.9986851",
     "lon": "11.3410791",
+    "value": 1
+  },
+  "Stavanger, Norway": {
+    "lat": "58.9699675",
+    "lon": "5.7318101",
     "value": 1
   },
   "Steinheim, Germany": {
@@ -5577,7 +6412,17 @@
   "Stockholm, Sweden": {
     "lat": "59.3251172",
     "lon": "18.0710935",
-    "value": 12
+    "value": 14
+  },
+  "Stoke-on-Trent, United Kingdom": {
+    "lat": "53.0162014",
+    "lon": "-2.1812607",
+    "value": 1
+  },
+  "Stoughton, United States": {
+    "lat": "42.1252079",
+    "lon": "-71.1022015",
+    "value": 1
   },
   "Stovring, Denmark": {
     "lat": "56.8847204",
@@ -5594,6 +6439,11 @@
     "lon": "13.9042481",
     "value": 1
   },
+  "Strzelin, Poland": {
+    "lat": "50.7809200",
+    "lon": "17.0683947",
+    "value": 1
+  },
   "Sturgis, United States": {
     "lat": "44.4144770",
     "lon": "-103.5091390",
@@ -5602,12 +6452,12 @@
   "Stuttgart, Germany": {
     "lat": "48.7784485",
     "lon": "9.1800132",
-    "value": 5
+    "value": 6
   },
   "Suginami City, Japan": {
     "lat": "35.6996212",
     "lon": "139.6363543",
-    "value": 3
+    "value": 4
   },
   "Suita, Japan": {
     "lat": "34.7594193",
@@ -5642,17 +6492,17 @@
   "Surabaya, Indonesia": {
     "lat": "-7.2462836",
     "lon": "112.7377674",
-    "value": 4
+    "value": 6
   },
   "Surakarta, Indonesia": {
     "lat": "-7.5692489",
     "lon": "110.8284480",
-    "value": 1
+    "value": 2
   },
   "Surat, India": {
     "lat": "21.2094892",
     "lon": "72.8317058",
-    "value": 1
+    "value": 2
   },
   "Surprise, United States": {
     "lat": "33.6292470",
@@ -5692,7 +6542,7 @@
   "Sydney, Australia": {
     "lat": "-33.8698439",
     "lon": "151.2082848",
-    "value": 17
+    "value": 22
   },
   "Syracuse, United States": {
     "lat": "43.0481221",
@@ -5747,7 +6597,7 @@
   "Taiwan": {
     "lat": "23.9739374",
     "lon": "120.9820179",
-    "value": 14
+    "value": 15
   },
   "Talgar, Kazakhstan": {
     "lat": "43.3027233",
@@ -5789,6 +6639,11 @@
     "lon": "106.6382161",
     "value": 1
   },
+  "Tangier, Morocco": {
+    "lat": "35.7625681",
+    "lon": "-5.8295062",
+    "value": 2
+  },
   "Taquaritinga, Brazil": {
     "lat": "-21.4064327",
     "lon": "-48.5056132",
@@ -5809,10 +6664,15 @@
     "lon": "1.2546057",
     "value": 1
   },
+  "Tartu, Estonia": {
+    "lat": "58.3779528",
+    "lon": "26.7290023",
+    "value": 1
+  },
   "Tashkent, Uzbekistan": {
     "lat": "41.3123363",
     "lon": "69.2787079",
-    "value": 1
+    "value": 2
   },
   "Tauranga, New Zealand": {
     "lat": "-37.6859006",
@@ -5842,12 +6702,17 @@
   "Tehran, Iran": {
     "lat": "35.6892523",
     "lon": "51.3896004",
-    "value": 9
+    "value": 10
   },
   "Tehuacan, Mexico": {
     "lat": "18.4658011",
     "lon": "-97.3978348",
     "value": 2
+  },
+  "Telgte, Germany": {
+    "lat": "51.9835220",
+    "lon": "7.7848590",
+    "value": 1
   },
   "Tempe, United States": {
     "lat": "33.4255117",
@@ -5877,7 +6742,7 @@
   "Thailand": {
     "lat": "14.8971921",
     "lon": "100.8327300",
-    "value": 7
+    "value": 9
   },
   "The Dalles, United States": {
     "lat": "45.6015056",
@@ -5887,7 +6752,7 @@
   "The Hague, Netherlands": {
     "lat": "52.0749456",
     "lon": "4.2696802",
-    "value": 4
+    "value": 5
   },
   "The Woodlands, United States": {
     "lat": "30.1734194",
@@ -5897,7 +6762,7 @@
   "Thessaloniki, Greece": {
     "lat": "40.6403167",
     "lon": "22.9352716",
-    "value": 1
+    "value": 2
   },
   "Thika, Kenya": {
     "lat": "-1.0366480",
@@ -5907,7 +6772,7 @@
   "Thiruvananthapuram, India": {
     "lat": "8.4882267",
     "lon": "76.9475510",
-    "value": 2
+    "value": 3
   },
   "Thu Dau Mot, Vietnam": {
     "lat": "10.9808621",
@@ -5924,6 +6789,11 @@
     "lon": "120.5710284",
     "value": 1
   },
+  "Timoteo, Brazil": {
+    "lat": "-19.5771395",
+    "lon": "-42.6436108",
+    "value": 1
+  },
   "Tlemcen, Algeria": {
     "lat": "34.8817890",
     "lon": "-1.3166990",
@@ -5932,7 +6802,7 @@
   "Toronto, Canada": {
     "lat": "43.6534817",
     "lon": "-79.3839347",
-    "value": 15
+    "value": 18
   },
   "Torrington, United States": {
     "lat": "41.8006523",
@@ -5949,9 +6819,19 @@
     "lon": "139.6860426",
     "value": 1
   },
+  "Toyooka, Japan": {
+    "lat": "35.5446737",
+    "lon": "134.8201126",
+    "value": 1
+  },
   "Trabzon, Türkiye": {
     "lat": "41.0054605",
     "lon": "39.7301463",
+    "value": 1
+  },
+  "Trelleborg, Sweden": {
+    "lat": "55.3759200",
+    "lon": "13.1461522",
     "value": 1
   },
   "Trikala, Greece": {
@@ -6004,20 +6884,40 @@
     "lon": "-67.4865808",
     "value": 1
   },
+  "Turnhout, Belgium": {
+    "lat": "51.3289320",
+    "lon": "4.9299924",
+    "value": 1
+  },
+  "Tustin, United States": {
+    "lat": "33.7458511",
+    "lon": "-117.8261660",
+    "value": 1
+  },
   "Türkiye": {
     "lat": "39.2940760",
     "lon": "35.2316631",
-    "value": 2
+    "value": 3
   },
   "Ukraine": {
     "lat": "49.4871968",
     "lon": "31.2718321",
-    "value": 2
+    "value": 3
   },
   "Ulaanbaatar, Mongolia": {
     "lat": "47.9184676",
     "lon": "106.9177016",
     "value": 6
+  },
+  "Ulhasnagar, India": {
+    "lat": "19.2236329",
+    "lon": "73.1671515",
+    "value": 1
+  },
+  "Ullensaker, Norway": {
+    "lat": "60.1541072",
+    "lon": "11.1984296",
+    "value": 1
   },
   "Ulverston, United Kingdom": {
     "lat": "54.1904260",
@@ -6047,16 +6947,21 @@
   "United Kingdom": {
     "lat": "54.7023545",
     "lon": "-3.2765753",
-    "value": 17
+    "value": 22
   },
   "United States": {
     "lat": "39.7837304",
     "lon": "-100.4458820",
-    "value": 35
+    "value": 61
   },
   "Unterhaching, Germany": {
     "lat": "48.0662249",
     "lon": "11.6102245",
+    "value": 1
+  },
+  "Uppsala, Sweden": {
+    "lat": "59.8586126",
+    "lon": "17.6387436",
     "value": 1
   },
   "Uriangato, Mexico": {
@@ -6082,7 +6987,7 @@
   "Utrecht, Netherlands": {
     "lat": "52.0907006",
     "lon": "5.1215634",
-    "value": 3
+    "value": 4
   },
   "Utrera, Spain": {
     "lat": "37.1824646",
@@ -6127,16 +7032,26 @@
   "Vancouver, Canada": {
     "lat": "49.2608724",
     "lon": "-123.1139520",
-    "value": 2
+    "value": 3
+  },
+  "Varanasi, India": {
+    "lat": "25.3356491",
+    "lon": "83.0076292",
+    "value": 1
   },
   "Varberg, Sweden": {
     "lat": "57.1057412",
     "lon": "12.2502949",
-    "value": 1
+    "value": 2
   },
   "Varna, Bulgaria": {
     "lat": "43.2073873",
     "lon": "27.9166653",
+    "value": 3
+  },
+  "Vasteras, Sweden": {
+    "lat": "59.6110992",
+    "lon": "16.5463679",
     "value": 1
   },
   "Vasylkiv, Ukraine": {
@@ -6162,6 +7077,11 @@
   "Velserbroek, Netherlands": {
     "lat": "52.4311302",
     "lon": "4.6603416",
+    "value": 1
+  },
+  "Velyka Omeliana, Ukraine": {
+    "lat": "50.5958520",
+    "lon": "26.1067807",
     "value": 1
   },
   "Venezuela": {
@@ -6192,7 +7112,7 @@
   "Vienna, Austria": {
     "lat": "48.2083537",
     "lon": "16.3725042",
-    "value": 17
+    "value": 20
   },
   "Viernheim, Germany": {
     "lat": "49.5401213",
@@ -6239,6 +7159,21 @@
     "lon": "-81.8699350",
     "value": 1
   },
+  "Ville-Marie, Canada": {
+    "lat": "45.5010803",
+    "lon": "-73.5681257",
+    "value": 1
+  },
+  "Vilnius, Lithuania": {
+    "lat": "54.6870458",
+    "lon": "25.2829111",
+    "value": 1
+  },
+  "Vilshofen an der Donau, Germany": {
+    "lat": "48.6258041",
+    "lon": "13.1643127",
+    "value": 1
+  },
   "Vina del Mar, Chile": {
     "lat": "-33.0244535",
     "lon": "-71.5517636",
@@ -6247,6 +7182,21 @@
   "Virar, India": {
     "lat": "19.4497996",
     "lon": "72.8120613",
+    "value": 1
+  },
+  "Visakhapatnam, India": {
+    "lat": "17.6935526",
+    "lon": "83.2921297",
+    "value": 1
+  },
+  "Visby, Sweden": {
+    "lat": "57.6379361",
+    "lon": "18.2979820",
+    "value": 1
+  },
+  "Vitoria da Conquista, Brazil": {
+    "lat": "-15.0747441",
+    "lon": "-40.8940303",
     "value": 1
   },
   "Vitoria, Brazil": {
@@ -6262,6 +7212,11 @@
   "Vladikavkaz, Russia": {
     "lat": "43.0245930",
     "lon": "44.6821100",
+    "value": 1
+  },
+  "Volgograd, Russia": {
+    "lat": "48.7081906",
+    "lon": "44.5153353",
     "value": 1
   },
   "Voronezh, Russia": {
@@ -6302,17 +7257,17 @@
   "Warsaw, Poland": {
     "lat": "52.2333742",
     "lon": "21.0711489",
-    "value": 29
+    "value": 36
   },
   "Washington, United States": {
     "lat": "38.8950368",
     "lon": "-77.0365427",
-    "value": 6
+    "value": 7
   },
   "Wateringen, Netherlands": {
     "lat": "52.0235098",
     "lon": "4.2745855",
-    "value": 1
+    "value": 4
   },
   "Wavre, Belgium": {
     "lat": "50.7169694",
@@ -6339,6 +7294,11 @@
     "lon": "174.7772114",
     "value": 1
   },
+  "Wells, United States": {
+    "lat": "40.7013353",
+    "lon": "-85.2116102",
+    "value": 1
+  },
   "Wenatchee, United States": {
     "lat": "47.4234599",
     "lon": "-120.3103490",
@@ -6362,6 +7322,11 @@
   "West Vancouver, Canada": {
     "lat": "49.3311208",
     "lon": "-123.1594790",
+    "value": 1
+  },
+  "West Wendover, United States": {
+    "lat": "40.7409656",
+    "lon": "-114.0751726",
     "value": 1
   },
   "West, Taiwan": {
@@ -6407,6 +7372,11 @@
   "Wildwood, United States": {
     "lat": "38.5806948",
     "lon": "-90.6314374",
+    "value": 1
+  },
+  "Wilkes-Barre, United States": {
+    "lat": "41.2464824",
+    "lon": "-75.8817316",
     "value": 1
   },
   "Wilmslow, United Kingdom": {
@@ -6457,11 +7427,21 @@
   "Wroclaw, Poland": {
     "lat": "51.1089776",
     "lon": "17.0326689",
-    "value": 6
+    "value": 8
   },
   "Wuhan, China": {
     "lat": "30.5788910",
     "lon": "114.2921197",
+    "value": 2
+  },
+  "Wurmla, Austria": {
+    "lat": "48.2541233",
+    "lon": "15.8603823",
+    "value": 1
+  },
+  "Wuxi, China": {
+    "lat": "31.5776626",
+    "lon": "120.2952752",
     "value": 1
   },
   "Wymore, United States": {
@@ -6472,6 +7452,16 @@
   "Xi'An, China": {
     "lat": "34.2610040",
     "lon": "108.9423363",
+    "value": 2
+  },
+  "Xiamen, China": {
+    "lat": "24.4801069",
+    "lon": "118.0853479",
+    "value": 1
+  },
+  "Xinxiang, China": {
+    "lat": "35.3086110",
+    "lon": "114.0511110",
     "value": 1
   },
   "Xinzhuang, Taiwan": {
@@ -6502,7 +7492,7 @@
   "Yangon, Myanmar (Burma)": {
     "lat": "16.7967129",
     "lon": "96.1609916",
-    "value": 2
+    "value": 3
   },
   "Yaroslavl, Russia": {
     "lat": "57.6508432",
@@ -6532,7 +7522,7 @@
   "Yokohama, Japan": {
     "lat": "35.4503381",
     "lon": "139.6343802",
-    "value": 1
+    "value": 2
   },
   "York, United Kingdom": {
     "lat": "53.9656579",
@@ -6557,7 +7547,7 @@
   "Zapopan, Mexico": {
     "lat": "20.7211203",
     "lon": "-103.3913671",
-    "value": 2
+    "value": 3
   },
   "Zaporizhzhia, Ukraine": {
     "lat": "47.8507859",
@@ -6574,6 +7564,26 @@
     "lon": "4.4730008",
     "value": 1
   },
+  "Zhangjiajie, China": {
+    "lat": "29.3738280",
+    "lon": "110.5301420",
+    "value": 5
+  },
+  "Zhengzhou, China": {
+    "lat": "34.7472531",
+    "lon": "113.6193210",
+    "value": 2
+  },
+  "Zhongshan, Taiwan": {
+    "lat": "25.0643611",
+    "lon": "121.5334680",
+    "value": 1
+  },
+  "Zhongzheng, Taiwan": {
+    "lat": "25.0323611",
+    "lon": "121.5182670",
+    "value": 1
+  },
   "Zhoushan, China": {
     "lat": "29.9873344",
     "lon": "122.2030363",
@@ -6587,7 +7597,7 @@
   "Zhuhai, China": {
     "lat": "22.2737340",
     "lon": "113.5721327",
-    "value": 1
+    "value": 3
   },
   "Zilina, Slovakia": {
     "lat": "49.2234674",
@@ -6597,6 +7607,11 @@
   "Zipaquira, Colombia": {
     "lat": "5.0234748",
     "lon": "-74.0039818",
+    "value": 1
+  },
+  "Zoeterwoude, Netherlands": {
+    "lat": "52.1138780",
+    "lon": "4.5051850",
     "value": 1
   },
   "Zurich, Switzerland": {

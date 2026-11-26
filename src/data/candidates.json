@@ -1,5 +1,22 @@
 {
+  "astro-flag": [
+    {
+      "pushed_at": "2026-08-02T06:30:37Z",
+      "stargazers_count": 10,
+      "url": "https://github.com/pascal-brand38/astro-dev"
+    },
+    {
+      "pushed_at": "2026-02-24T10:54:25Z",
+      "stargazers_count": 2,
+      "url": "https://github.com/danielw-sudo/astro-flag"
+    }
+  ],
   "leaflet": [
+    {
+      "pushed_at": "2026-10-04T03:07:22Z",
+      "stargazers_count": 754,
+      "url": "https://github.com/emsifa/api-wilayah-indonesia"
+    },
     {
       "pushed_at": "2026-08-05T15:55:49Z",
       "stargazers_count": 202,
@@ -11,9 +28,29 @@
       "url": "https://github.com/rubenmarcus/csbrasil"
     },
     {
-      "pushed_at": "2026-08-02T00:36:24Z",
-      "stargazers_count": 25,
-      "url": "https://github.com/dmquant/vibe"
+      "pushed_at": "2026-10-04T15:43:07Z",
+      "stargazers_count": 33,
+      "url": "https://github.com/thewakingsands/novice-network"
+    },
+    {
+      "pushed_at": "2026-10-01T17:52:15Z",
+      "stargazers_count": 29,
+      "url": "https://github.com/CatClawed/barrelwisdom"
+    },
+    {
+      "pushed_at": "2026-10-04T19:30:17Z",
+      "stargazers_count": 22,
+      "url": "https://github.com/jonahberg/the-blue-board"
+    },
+    {
+      "pushed_at": "2026-10-01T14:13:37Z",
+      "stargazers_count": 22,
+      "url": "https://github.com/loremaps/loremaps"
+    },
+    {
+      "pushed_at": "2026-10-04T20:00:03Z",
+      "stargazers_count": 14,
+      "url": "https://github.com/JustChr/BavarianData"
     },
     {
       "pushed_at": "2026-07-24T04:29:05Z",
@@ -51,6 +88,11 @@
       "url": "https://github.com/issam-seghir/astralyn"
     },
     {
+      "pushed_at": "2026-10-02T06:45:08Z",
+      "stargazers_count": 8,
+      "url": "https://github.com/SlashGordon/astro-gallery"
+    },
+    {
       "pushed_at": "2026-05-27T10:23:33Z",
       "stargazers_count": 7,
       "url": "https://github.com/blokada-rs/sajt"
@@ -59,11 +101,6 @@
       "pushed_at": "2026-06-10T08:35:50Z",
       "stargazers_count": 7,
       "url": "https://github.com/FujoWebDev/astrolabe"
-    },
-    {
-      "pushed_at": "2026-07-31T19:16:34Z",
-      "stargazers_count": 7,
-      "url": "https://github.com/GenSpectrum/dashboards"
     },
     {
       "pushed_at": "2026-06-30T01:49:56Z",
@@ -106,6 +143,11 @@
       "url": "https://github.com/hawkinslabdev/mijnmotorparkeren"
     },
     {
+      "pushed_at": "2026-10-05T08:12:17Z",
+      "stargazers_count": 5,
+      "url": "https://github.com/italia-opensource/italiaopensource.com"
+    },
+    {
       "pushed_at": "2026-07-30T10:21:34Z",
       "stargazers_count": 5,
       "url": "https://github.com/kaerozhi/minimalstudio"
@@ -146,6 +188,11 @@
       "url": "https://github.com/AAAAAZBX/AAAAAZBX.github.io"
     },
     {
+      "pushed_at": "2026-08-27T01:35:12Z",
+      "stargazers_count": 4,
+      "url": "https://github.com/acorn1010/carshare"
+    },
+    {
       "pushed_at": "2026-05-06T19:53:07Z",
       "stargazers_count": 4,
       "url": "https://github.com/anniebritton/NPS-Open-Climate-Data"
@@ -166,9 +213,19 @@
       "url": "https://github.com/electiondata-my/meco-front"
     },
     {
+      "pushed_at": "2026-10-05T00:55:36Z",
+      "stargazers_count": 4,
+      "url": "https://github.com/fsucieta/fsucieta.github.io"
+    },
+    {
       "pushed_at": "2026-08-02T05:10:50Z",
       "stargazers_count": 4,
       "url": "https://github.com/gathering/tgno-frontend"
+    },
+    {
+      "pushed_at": "2026-09-02T10:07:18Z",
+      "stargazers_count": 4,
+      "url": "https://github.com/jgorostegui/eclipse-atlas"
     },
     {
       "pushed_at": "2026-07-15T12:29:17Z",
@@ -186,6 +243,11 @@
       "url": "https://github.com/pedrovelasquez9/sismicaid"
     },
     {
+      "pushed_at": "2026-10-06T06:35:09Z",
+      "stargazers_count": 4,
+      "url": "https://github.com/pepeangell5/PEPEANGELL.DEV"
+    },
+    {
       "pushed_at": "2026-08-02T08:48:38Z",
       "stargazers_count": 4,
       "url": "https://github.com/seriousd6/Seriousd6.github.io"
@@ -196,9 +258,24 @@
       "url": "https://github.com/sportclimbing/web"
     },
     {
+      "pushed_at": "2026-10-06T07:27:40Z",
+      "stargazers_count": 4,
+      "url": "https://github.com/UNopenGIS/foil4g"
+    },
+    {
       "pushed_at": "2026-07-29T13:55:22Z",
       "stargazers_count": 4,
       "url": "https://github.com/zeforgezenica/smetovi"
+    },
+    {
+      "pushed_at": "2026-08-12T06:35:33Z",
+      "stargazers_count": 3,
+      "url": "https://github.com/0B6OS/spacetime-clock-app"
+    },
+    {
+      "pushed_at": "2026-10-05T09:11:35Z",
+      "stargazers_count": 3,
+      "url": "https://github.com/amalshaji/cafeblr"
     },
     {
       "pushed_at": "2026-07-01T01:42:41Z",
@@ -206,9 +283,19 @@
       "url": "https://github.com/andystitt829/mutual-aid-in-philly"
     },
     {
+      "pushed_at": "2026-08-23T21:00:28Z",
+      "stargazers_count": 3,
+      "url": "https://github.com/anonomi-org/anonomi.org"
+    },
+    {
       "pushed_at": "2026-07-09T19:43:29Z",
       "stargazers_count": 3,
       "url": "https://github.com/BarlowR/NorCal-Hike-and-Fly"
+    },
+    {
+      "pushed_at": "2026-09-10T03:14:15Z",
+      "stargazers_count": 3,
+      "url": "https://github.com/betich/tracker"
     },
     {
       "pushed_at": "2026-06-10T14:29:21Z",
@@ -224,6 +311,11 @@
       "pushed_at": "2026-08-01T14:30:18Z",
       "stargazers_count": 3,
       "url": "https://github.com/cosmoart/jobzilla"
+    },
+    {
+      "pushed_at": "2026-10-05T14:08:54Z",
+      "stargazers_count": 3,
+      "url": "https://github.com/DongYang26/awesome-radio-map-estimation"
     },
     {
       "pushed_at": "2026-08-02T06:23:00Z",
@@ -271,6 +363,11 @@
       "url": "https://github.com/reii23/usach-premium"
     },
     {
+      "pushed_at": "2026-08-24T06:19:16Z",
+      "stargazers_count": 3,
+      "url": "https://github.com/rexxars/espen-codes"
+    },
+    {
       "pushed_at": "2026-06-22T21:49:10Z",
       "stargazers_count": 3,
       "url": "https://github.com/sebastian-fraga/viceclub"
@@ -279,6 +376,11 @@
       "pushed_at": "2026-07-31T21:53:09Z",
       "stargazers_count": 3,
       "url": "https://github.com/starspacegroup/spacetime-clock"
+    },
+    {
+      "pushed_at": "2026-09-25T13:08:47Z",
+      "stargazers_count": 3,
+      "url": "https://github.com/thomaslillo/tomtropolis"
     },
     {
       "pushed_at": "2026-05-06T17:40:35Z",
@@ -299,6 +401,16 @@
       "pushed_at": "2026-04-19T19:48:14Z",
       "stargazers_count": 3,
       "url": "https://github.com/YetonDew/lexis"
+    },
+    {
+      "pushed_at": "2026-10-03T19:28:22Z",
+      "stargazers_count": 3,
+      "url": "https://github.com/yingjinghuang/geo-deadlines"
+    },
+    {
+      "pushed_at": "2026-09-03T15:33:35Z",
+      "stargazers_count": 3,
+      "url": "https://github.com/yogiepratama1/telemetry-engine"
     },
     {
       "pushed_at": "2026-07-21T06:31:58Z",
@@ -361,6 +473,11 @@
       "url": "https://github.com/blaudden/mtbo-sajten"
     },
     {
+      "pushed_at": "2026-10-04T17:49:11Z",
+      "stargazers_count": 2,
+      "url": "https://github.com/BreederHQ/breederhq-www"
+    },
+    {
       "pushed_at": "2026-08-02T08:40:08Z",
       "stargazers_count": 2,
       "url": "https://github.com/cadamsmith/cadamsmith.dev"
@@ -379,6 +496,11 @@
       "pushed_at": "2026-07-13T06:32:38Z",
       "stargazers_count": 2,
       "url": "https://github.com/desertthunder/website"
+    },
+    {
+      "pushed_at": "2026-10-03T21:30:10Z",
+      "stargazers_count": 2,
+      "url": "https://github.com/elimelt/web"
     },
     {
       "pushed_at": "2026-08-01T18:52:38Z",
@@ -411,6 +533,11 @@
       "url": "https://github.com/hellotham/hellotham.github.io"
     },
     {
+      "pushed_at": "2026-09-22T22:50:21Z",
+      "stargazers_count": 2,
+      "url": "https://github.com/JHU-DBF/jhu-dbf.github.io"
+    },
+    {
       "pushed_at": "2026-08-01T04:43:05Z",
       "stargazers_count": 2,
       "url": "https://github.com/judaicadh/kaplan"
@@ -419,6 +546,21 @@
       "pushed_at": "2026-08-01T22:31:46Z",
       "stargazers_count": 2,
       "url": "https://github.com/JULIANJUAREZMX01/MueveCancun"
+    },
+    {
+      "pushed_at": "2026-09-06T17:55:35Z",
+      "stargazers_count": 2,
+      "url": "https://github.com/kbrakke/the-mythic-age"
+    },
+    {
+      "pushed_at": "2026-09-26T10:31:00Z",
+      "stargazers_count": 2,
+      "url": "https://github.com/Leo-Galli/Aegis-Beacon"
+    },
+    {
+      "pushed_at": "2026-09-28T21:30:22Z",
+      "stargazers_count": 2,
+      "url": "https://github.com/lfilho/cv"
     },
     {
       "pushed_at": "2026-06-25T17:26:06Z",
@@ -453,6 +595,11 @@
     {
       "pushed_at": "2026-04-12T03:46:06Z",
       "stargazers_count": 2,
+      "url": "https://github.com/pushkaraj-1/nasa-mission-control"
+    },
+    {
+      "pushed_at": "2026-04-12T03:46:06Z",
+      "stargazers_count": 2,
       "url": "https://github.com/Pushks18/nasa-mission-control"
     },
     {
@@ -476,9 +623,19 @@
       "url": "https://github.com/ShiinaAiiko/nyanya-toolbox"
     },
     {
+      "pushed_at": "2026-08-26T17:47:23Z",
+      "stargazers_count": 2,
+      "url": "https://github.com/SrivarsanK/SIH-inthack-2026"
+    },
+    {
       "pushed_at": "2026-08-01T20:35:40Z",
       "stargazers_count": 2,
       "url": "https://github.com/starman011/flightspace"
+    },
+    {
+      "pushed_at": "2026-10-04T08:49:59Z",
+      "stargazers_count": 2,
+      "url": "https://github.com/the-monolith-project/EPI-Aetheris"
     },
     {
       "pushed_at": "2026-07-31T03:14:43Z",
@@ -486,14 +643,29 @@
       "url": "https://github.com/trueberryless-org/felixs"
     },
     {
+      "pushed_at": "2026-09-21T02:10:40Z",
+      "stargazers_count": 2,
+      "url": "https://github.com/trueberryless/felixs.dev"
+    },
+    {
       "pushed_at": "2026-07-13T10:35:00Z",
       "stargazers_count": 2,
       "url": "https://github.com/valerionarcisi/valerio-blog"
     },
     {
+      "pushed_at": "2026-10-06T05:38:53Z",
+      "stargazers_count": 2,
+      "url": "https://github.com/veetrlabs/veetr"
+    },
+    {
       "pushed_at": "2026-03-01T16:47:46Z",
       "stargazers_count": 2,
       "url": "https://github.com/Vicente015/tuparada"
+    },
+    {
+      "pushed_at": "2026-05-25T09:32:02Z",
+      "stargazers_count": 2,
+      "url": "https://github.com/Wibjibit/CF-T1000e-Tracker"
     },
     {
       "pushed_at": "2026-06-15T04:14:32Z",
@@ -504,6 +676,11 @@
       "pushed_at": "2026-01-03T07:20:39Z",
       "stargazers_count": 1,
       "url": "https://github.com/abbasyasin1n2/homenest-clientside"
+    },
+    {
+      "pushed_at": "2026-09-25T07:00:32Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/ACIDCH/ACIDCH.github.io"
     },
     {
       "pushed_at": "2026-03-16T10:42:34Z",
@@ -519,6 +696,11 @@
       "pushed_at": "2026-07-18T00:36:47Z",
       "stargazers_count": 1,
       "url": "https://github.com/AkshayNarayananB/SollungoMaami"
+    },
+    {
+      "pushed_at": "2026-10-03T10:50:43Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/albarshi996/warehouse-system"
     },
     {
       "pushed_at": "2026-03-25T11:14:49Z",
@@ -571,6 +753,16 @@
       "url": "https://github.com/bellonaut/mywebsite"
     },
     {
+      "pushed_at": "2026-08-31T16:18:50Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/benayachessa/Skripsi"
+    },
+    {
+      "pushed_at": "2026-09-18T21:22:52Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/betich/betich.me"
+    },
+    {
       "pushed_at": "2026-06-21T19:21:55Z",
       "stargazers_count": 1,
       "url": "https://github.com/bobhampton/darkSky"
@@ -601,9 +793,19 @@
       "url": "https://github.com/CapyPay-Project/CapyPay-App"
     },
     {
+      "pushed_at": "2026-10-05T15:35:31Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/code198x/website"
+    },
+    {
       "pushed_at": "2026-05-08T05:16:53Z",
       "stargazers_count": 1,
       "url": "https://github.com/columk1/hagar-pro"
+    },
+    {
+      "pushed_at": "2026-10-02T22:38:26Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/consciousclarity/nusa.business"
     },
     {
       "pushed_at": "2026-07-06T18:46:04Z",
@@ -666,6 +868,11 @@
       "url": "https://github.com/fritjofherrstrom-png/parranda"
     },
     {
+      "pushed_at": "2026-09-27T13:57:49Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/fweidner/GlassesBeGone"
+    },
+    {
       "pushed_at": "2026-07-02T19:45:06Z",
       "stargazers_count": 1,
       "url": "https://github.com/GaspardCulis/svguez"
@@ -681,9 +888,24 @@
       "url": "https://github.com/geobtaa/geobtaa.github.io"
     },
     {
+      "pushed_at": "2026-09-01T21:10:46Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/gilmry/derniere-chance"
+    },
+    {
+      "pushed_at": "2026-10-01T12:26:00Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/gmrafi/cfsbr-selensync"
+    },
+    {
       "pushed_at": "2026-06-10T20:57:58Z",
       "stargazers_count": 1,
       "url": "https://github.com/gosimfoundation/paris2026"
+    },
+    {
+      "pushed_at": "2026-10-05T14:51:52Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/guluc3m/webpage"
     },
     {
       "pushed_at": "2026-01-31T18:17:01Z",
@@ -704,6 +926,16 @@
       "pushed_at": "2026-07-27T10:14:30Z",
       "stargazers_count": 1,
       "url": "https://github.com/hrcosigntheta/travelblog-website-template"
+    },
+    {
+      "pushed_at": "2026-09-02T03:52:09Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/huangzesen/us-dc-intel"
+    },
+    {
+      "pushed_at": "2026-10-04T22:12:11Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/IllyrianBrains/website"
     },
     {
       "pushed_at": "2026-04-17T19:19:32Z",
@@ -731,9 +963,24 @@
       "url": "https://github.com/Its-Just-Nans/Its-Just-Nans.github.io"
     },
     {
+      "pushed_at": "2026-09-28T19:33:34Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/ivangetmanov/getmanov"
+    },
+    {
+      "pushed_at": "2026-10-06T10:19:18Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/J1ngYue/JingYue-Blog"
+    },
+    {
       "pushed_at": "2026-05-01T08:22:34Z",
       "stargazers_count": 1,
       "url": "https://github.com/ja1zlo/ja1zlo.u-tokyo.org"
+    },
+    {
+      "pushed_at": "2026-09-24T08:07:32Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/jackwatters45/portfolio-site"
     },
     {
       "pushed_at": "2026-07-12T21:24:28Z",
@@ -756,6 +1003,11 @@
       "url": "https://github.com/johaq/robocup-home-redesign"
     },
     {
+      "pushed_at": "2026-09-29T19:39:28Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/JoseSilva84/cadastro-duplas-missionaria-iasd"
+    },
+    {
       "pushed_at": "2026-05-16T12:40:29Z",
       "stargazers_count": 1,
       "url": "https://github.com/JostingHer/Careless"
@@ -776,6 +1028,11 @@
       "url": "https://github.com/kadza/kite-lodz"
     },
     {
+      "pushed_at": "2026-09-20T20:30:41Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/KevinArce/SVX"
+    },
+    {
       "pushed_at": "2026-08-05T06:07:17Z",
       "stargazers_count": 1,
       "url": "https://github.com/khaledssbd/UrbanUtopia-project-client-side"
@@ -789,6 +1046,21 @@
       "pushed_at": "2026-07-29T16:18:38Z",
       "stargazers_count": 1,
       "url": "https://github.com/kryptonum-dev/fabryka-atrakcji"
+    },
+    {
+      "pushed_at": "2026-09-29T07:32:02Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/ksabhinav/projectfiner"
+    },
+    {
+      "pushed_at": "2026-10-04T03:02:06Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/Kuanhao-Chao/Kuanhao-Chao.github.io"
+    },
+    {
+      "pushed_at": "2026-10-03T17:01:08Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/kyleskrinak/skrinak-creative"
     },
     {
       "pushed_at": "2026-06-27T20:17:07Z",
@@ -851,6 +1123,11 @@
       "url": "https://github.com/mayurdongare269/GaganLink"
     },
     {
+      "pushed_at": "2026-10-04T08:28:32Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/Mehedihasan444/parcel-management-system"
+    },
+    {
       "pushed_at": "2026-08-01T10:03:10Z",
       "stargazers_count": 1,
       "url": "https://github.com/Merwanski/merwan.birem"
@@ -861,9 +1138,24 @@
       "url": "https://github.com/mighty840/swarmhaul-pitch"
     },
     {
+      "pushed_at": "2026-09-30T03:01:26Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/Mino-Mateo/Mino-Mateo.github.io"
+    },
+    {
+      "pushed_at": "2026-06-26T07:10:55Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/Mizumi25/arkzen"
+    },
+    {
       "pushed_at": "2026-06-02T18:00:36Z",
       "stargazers_count": 1,
       "url": "https://github.com/mkuhlmann/impf-dich-website"
+    },
+    {
+      "pushed_at": "2026-09-06T22:25:42Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/mohannadotaibi/astro_mohannadotaibi.com"
     },
     {
       "pushed_at": "2026-08-01T19:27:46Z",
@@ -886,9 +1178,19 @@
       "url": "https://github.com/oceansensing/oceansensing.github.io"
     },
     {
+      "pushed_at": "2026-10-06T09:10:53Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/ochrance-cz/web"
+    },
+    {
       "pushed_at": "2026-07-15T13:22:28Z",
       "stargazers_count": 1,
       "url": "https://github.com/Oussama-ay/astroleet"
+    },
+    {
+      "pushed_at": "2026-08-29T05:18:34Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/paranoira/anteastra"
     },
     {
       "pushed_at": "2026-07-31T17:37:54Z",
@@ -904,6 +1206,11 @@
       "pushed_at": "2026-06-23T12:19:46Z",
       "stargazers_count": 1,
       "url": "https://github.com/PranavReddy2703/beta-swecha"
+    },
+    {
+      "pushed_at": "2026-09-20T03:40:15Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/pro-npc/Inteltrace"
     },
     {
       "pushed_at": "2026-07-22T02:44:55Z",
@@ -936,6 +1243,11 @@
       "url": "https://github.com/RKEX/AeroWeather"
     },
     {
+      "pushed_at": "2026-10-05T09:38:10Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/ryan-saffer/fizz-kidz"
+    },
+    {
       "pushed_at": "2026-06-30T09:33:56Z",
       "stargazers_count": 1,
       "url": "https://github.com/S33D-life/ancient-roots-map"
@@ -961,6 +1273,11 @@
       "url": "https://github.com/SoyMaoza/AstroCast"
     },
     {
+      "pushed_at": "2026-10-06T11:55:11Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/stamm-phoenix/website-astro"
+    },
+    {
       "pushed_at": "2026-03-27T15:13:32Z",
       "stargazers_count": 1,
       "url": "https://github.com/stepstev/oceanphenix.fr"
@@ -981,9 +1298,19 @@
       "url": "https://github.com/sverdejot/beacon"
     },
     {
+      "pushed_at": "2026-10-06T01:56:46Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/swetonyancelmo/amigos-do-nordeste-web"
+    },
+    {
       "pushed_at": "2026-07-24T15:15:16Z",
       "stargazers_count": 1,
       "url": "https://github.com/sylvainDNS/communile.fr"
+    },
+    {
+      "pushed_at": "2026-09-11T07:24:43Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/tacastillo/trip-db"
     },
     {
       "pushed_at": "2026-08-01T15:48:43Z",
@@ -999,6 +1326,11 @@
       "pushed_at": "2026-03-11T15:20:15Z",
       "stargazers_count": 1,
       "url": "https://github.com/tech-by-design/tech-by-design.github.io"
+    },
+    {
+      "pushed_at": "2026-09-29T20:14:26Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/teeaatu/Aatu-Alatalo-Portfolio"
     },
     {
       "pushed_at": "2026-02-16T20:09:18Z",
@@ -1031,14 +1363,29 @@
       "url": "https://github.com/valbuildr/micro-transit"
     },
     {
+      "pushed_at": "2026-10-05T03:39:33Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/vasfvitor/virtuaires"
+    },
+    {
       "pushed_at": "2026-08-05T11:45:09Z",
       "stargazers_count": 1,
       "url": "https://github.com/veritasderman-rgb/marienbad"
     },
     {
+      "pushed_at": "2026-08-21T02:19:56Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/vextremera/arcadia"
+    },
+    {
       "pushed_at": "2026-03-12T11:28:08Z",
       "stargazers_count": 1,
       "url": "https://github.com/XDMINT/hellasWebsite"
+    },
+    {
+      "pushed_at": "2026-08-29T21:27:34Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/yahir140306/RANTU-AplicacionWeb"
     },
     {
       "pushed_at": "2026-07-15T05:04:54Z",
@@ -1101,6 +1448,11 @@
       "pushed_at": "2026-05-23T10:28:56Z",
       "stargazers_count": 2,
       "url": "https://github.com/bombergio/michelin"
+    },
+    {
+      "pushed_at": "2026-10-01T14:48:18Z",
+      "stargazers_count": 2,
+      "url": "https://github.com/chiawase/chi-astro"
     },
     {
       "pushed_at": "2026-04-01T15:51:18Z",
@@ -1195,6 +1547,11 @@
       "url": "https://github.com/kunalshetye/opti-astro"
     },
     {
+      "pushed_at": "2026-10-05T13:33:13Z",
+      "stargazers_count": 5,
+      "url": "https://github.com/green-ecolution/green-ecolution.de"
+    },
+    {
       "pushed_at": "2026-07-30T16:32:52Z",
       "stargazers_count": 5,
       "url": "https://github.com/italia/design-italia-astro-starterkit"
@@ -1235,6 +1592,11 @@
       "url": "https://github.com/ecojrsg/ecojrsg.dev"
     },
     {
+      "pushed_at": "2026-07-02T14:32:25Z",
+      "stargazers_count": 2,
+      "url": "https://github.com/galawar/travellian-lp"
+    },
+    {
       "pushed_at": "2026-07-27T23:06:27Z",
       "stargazers_count": 2,
       "url": "https://github.com/MrSzasz/Frontend_Portfolio"
@@ -1253,6 +1615,11 @@
       "pushed_at": "2026-01-07T06:59:26Z",
       "stargazers_count": 2,
       "url": "https://github.com/Will-Style/Astro-Boilerplates-With-Barba"
+    },
+    {
+      "pushed_at": "2026-09-12T21:43:07Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/Angelito91/angelito91.github.io"
     },
     {
       "pushed_at": "2026-07-07T22:05:35Z",
@@ -1345,6 +1712,11 @@
       "url": "https://github.com/robot-cs/robot-cs_lp"
     },
     {
+      "pushed_at": "2026-10-06T06:35:55Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/shirish-psych-ncr/MIND_WEBSITE"
+    },
+    {
       "pushed_at": "2026-01-29T12:06:06Z",
       "stargazers_count": 1,
       "url": "https://github.com/StudioRvAndCo/Website"
@@ -1353,6 +1725,11 @@
       "pushed_at": "2026-08-02T04:32:09Z",
       "stargazers_count": 1,
       "url": "https://github.com/t2del/t2del-astro-cloudflare"
+    },
+    {
+      "pushed_at": "2026-09-11T13:07:48Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/thekusaldarshana/whatsthetime"
     },
     {
       "pushed_at": "2026-06-03T16:04:39Z",
@@ -1367,9 +1744,39 @@
   ],
   "swiper": [
     {
+      "pushed_at": "2026-11-26T16:53:56Z",
+      "stargazers_count": 470,
+      "url": "https://github.com/esphome/esphome.io"
+    },
+    {
+      "pushed_at": "2026-06-23T10:35:30Z",
+      "stargazers_count": 231,
+      "url": "https://github.com/zeon-studio/storeplate"
+    },
+    {
+      "pushed_at": "2026-11-25T23:49:16Z",
+      "stargazers_count": 158,
+      "url": "https://github.com/akash-network/website"
+    },
+    {
+      "pushed_at": "2026-10-29T04:01:33Z",
+      "stargazers_count": 61,
+      "url": "https://github.com/dantehemerson/dantecalderon.com"
+    },
+    {
       "pushed_at": "2026-06-24T07:11:45Z",
       "stargazers_count": 26,
       "url": "https://github.com/oxygenna-themes/mizu-light-astro-theme"
+    },
+    {
+      "pushed_at": "2026-02-08T20:14:22Z",
+      "stargazers_count": 26,
+      "url": "https://github.com/thriving-dev/kafka-streams-topology-design"
+    },
+    {
+      "pushed_at": "2026-10-05T14:59:26Z",
+      "stargazers_count": 16,
+      "url": "https://github.com/OpenHomeFoundation/openhomefoundation.org"
     },
     {
       "pushed_at": "2026-07-04T07:54:08Z",
@@ -1377,14 +1784,14 @@
       "url": "https://github.com/AnnaBurd/web-real-estate"
     },
     {
-      "pushed_at": "2026-07-21T22:06:30Z",
-      "stargazers_count": 12,
-      "url": "https://github.com/openlid/openlid"
-    },
-    {
       "pushed_at": "2026-05-29T22:13:09Z",
       "stargazers_count": 12,
       "url": "https://github.com/rosnovsky/rosnovsky.us"
+    },
+    {
+      "pushed_at": "2026-05-03T16:30:24Z",
+      "stargazers_count": 11,
+      "url": "https://github.com/pascal-brand38/astro-splide"
     },
     {
       "pushed_at": "2026-05-11T18:52:37Z",
@@ -1395,6 +1802,16 @@
       "pushed_at": "2026-07-23T18:46:49Z",
       "stargazers_count": 8,
       "url": "https://github.com/stanford-oval/oval-website"
+    },
+    {
+      "pushed_at": "2026-09-27T17:49:28Z",
+      "stargazers_count": 7,
+      "url": "https://github.com/home-assistant/works-with.home-assistant.io"
+    },
+    {
+      "pushed_at": "2026-09-07T13:01:17Z",
+      "stargazers_count": 6,
+      "url": "https://github.com/ahashem/lernen-mit-geschichten"
     },
     {
       "pushed_at": "2026-06-09T07:33:14Z",
@@ -1412,6 +1829,11 @@
       "url": "https://github.com/FlisolGYE-2025/web"
     },
     {
+      "pushed_at": "2026-10-30T07:23:50Z",
+      "stargazers_count": 5,
+      "url": "https://github.com/itsbilolbek/kiritish.uz"
+    },
+    {
       "pushed_at": "2026-07-30T10:21:34Z",
       "stargazers_count": 5,
       "url": "https://github.com/kaerozhi/minimalstudio"
@@ -1427,6 +1849,11 @@
       "url": "https://github.com/nocobase/website"
     },
     {
+      "pushed_at": "2026-09-16T14:57:46Z",
+      "stargazers_count": 5,
+      "url": "https://github.com/PlaySorbonne/psu_site"
+    },
+    {
       "pushed_at": "2026-07-24T16:08:24Z",
       "stargazers_count": 5,
       "url": "https://github.com/santoshyadavdev/portfolio"
@@ -1437,9 +1864,19 @@
       "url": "https://github.com/ZhanYiHui06/Avalon"
     },
     {
+      "pushed_at": "2026-08-08T13:54:36Z",
+      "stargazers_count": 4,
+      "url": "https://github.com/Famdesc/Famdesc-UI"
+    },
+    {
       "pushed_at": "2026-03-06T18:53:24Z",
       "stargazers_count": 4,
       "url": "https://github.com/JuanPabloDiaz/jpdiaz"
+    },
+    {
+      "pushed_at": "2026-05-14T01:44:48Z",
+      "stargazers_count": 4,
+      "url": "https://github.com/mair-community/mair.community"
     },
     {
       "pushed_at": "2026-02-21T19:24:38Z",
@@ -1450,6 +1887,11 @@
       "pushed_at": "2026-05-14T01:44:48Z",
       "stargazers_count": 4,
       "url": "https://github.com/mohamedELBAHA/mair.community"
+    },
+    {
+      "pushed_at": "2026-10-05T07:03:19Z",
+      "stargazers_count": 4,
+      "url": "https://github.com/solarnusantara/solar-nusantara.id"
     },
     {
       "pushed_at": "2026-06-27T07:20:45Z",
@@ -1467,6 +1909,11 @@
       "url": "https://github.com/Umineko-Project-CN/snsteam-portal"
     },
     {
+      "pushed_at": "2026-08-13T13:32:43Z",
+      "stargazers_count": 3,
+      "url": "https://github.com/afonsojramos/adealma"
+    },
+    {
       "pushed_at": "2026-08-01T04:37:58Z",
       "stargazers_count": 3,
       "url": "https://github.com/alexsab-ru/astro-components"
@@ -1477,9 +1924,24 @@
       "url": "https://github.com/denver-space/website"
     },
     {
+      "pushed_at": "2026-11-14T17:57:09Z",
+      "stargazers_count": 3,
+      "url": "https://github.com/Dialogh/dialogh-landing"
+    },
+    {
       "pushed_at": "2026-07-02T04:19:40Z",
       "stargazers_count": 3,
       "url": "https://github.com/diegofcornejo/evolutionygo-web-ranking"
+    },
+    {
+      "pushed_at": "2026-10-16T17:52:45Z",
+      "stargazers_count": 3,
+      "url": "https://github.com/FoxxMD/blog"
+    },
+    {
+      "pushed_at": "2026-08-09T10:59:56Z",
+      "stargazers_count": 3,
+      "url": "https://github.com/maniksarker25/rainbow-feast-restaurent-client"
     },
     {
       "pushed_at": "2026-03-28T20:20:55Z",
@@ -1510,6 +1972,16 @@
       "pushed_at": "2026-03-10T23:25:05Z",
       "stargazers_count": 2,
       "url": "https://github.com/abakus-ntnu/abakusrevyen"
+    },
+    {
+      "pushed_at": "2026-07-01T19:27:39Z",
+      "stargazers_count": 2,
+      "url": "https://github.com/andrew-saeed/portfolio"
+    },
+    {
+      "pushed_at": "2026-07-17T09:30:27Z",
+      "stargazers_count": 2,
+      "url": "https://github.com/AntGervais/baptiste-clisson"
     },
     {
       "pushed_at": "2026-07-27T00:55:01Z",
@@ -1552,6 +2024,21 @@
       "url": "https://github.com/gmaxsoft/AstroWebsite"
     },
     {
+      "pushed_at": "2026-11-26T16:35:26Z",
+      "stargazers_count": 2,
+      "url": "https://github.com/halfmage/qizify-website"
+    },
+    {
+      "pushed_at": "2026-07-27T12:16:37Z",
+      "stargazers_count": 2,
+      "url": "https://github.com/hellotham/hellotham.github.io"
+    },
+    {
+      "pushed_at": "2026-09-25T08:12:46Z",
+      "stargazers_count": 2,
+      "url": "https://github.com/Hessuew/monorepo"
+    },
+    {
       "pushed_at": "2026-01-21T16:14:04Z",
       "stargazers_count": 2,
       "url": "https://github.com/JenishMS/jenishMS.github.io"
@@ -1562,9 +2049,19 @@
       "url": "https://github.com/JeremieAlcaraz/j12zdotcom"
     },
     {
+      "pushed_at": "2026-10-15T09:00:58Z",
+      "stargazers_count": 2,
+      "url": "https://github.com/josbeir/carver"
+    },
+    {
       "pushed_at": "2026-05-11T03:47:35Z",
       "stargazers_count": 2,
       "url": "https://github.com/kobekapoor/Nudge-The-Web"
+    },
+    {
+      "pushed_at": "2026-06-05T21:00:31Z",
+      "stargazers_count": 2,
+      "url": "https://github.com/LedaThemis/portfolio"
     },
     {
       "pushed_at": "2026-07-23T18:49:50Z",
@@ -1602,6 +2099,11 @@
       "url": "https://github.com/sebastian-fraga/sebastian-fraga"
     },
     {
+      "pushed_at": "2026-10-05T08:50:19Z",
+      "stargazers_count": 2,
+      "url": "https://github.com/shotcowboystyle/shotcowboystyle.github.io"
+    },
+    {
       "pushed_at": "2026-01-26T02:10:34Z",
       "stargazers_count": 2,
       "url": "https://github.com/sidetoolco/org-charts"
@@ -1632,6 +2134,11 @@
       "url": "https://github.com/ZEDLABS-TEKNOLOGI-INDONESIA/mtsn1pandeglang"
     },
     {
+      "pushed_at": "2026-10-04T12:12:06Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/3au4uwkos/kop-team"
+    },
+    {
       "pushed_at": "2026-07-25T10:37:29Z",
       "stargazers_count": 1,
       "url": "https://github.com/7591yj/7591yj.github.io"
@@ -1640,6 +2147,11 @@
       "pushed_at": "2026-01-03T07:20:39Z",
       "stargazers_count": 1,
       "url": "https://github.com/abbasyasin1n2/homenest-clientside"
+    },
+    {
+      "pushed_at": "2026-09-17T03:27:18Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/aizawaayame/tanedanobata-blog"
     },
     {
       "pushed_at": "2026-05-24T14:50:20Z",
@@ -1662,9 +2174,24 @@
       "url": "https://github.com/andriyandriyan/randori"
     },
     {
+      "pushed_at": "2026-10-05T14:02:07Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/astor-dev/astor-web"
+    },
+    {
+      "pushed_at": "2026-09-29T21:15:27Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/AstroSewaNepal/astro-website"
+    },
+    {
       "pushed_at": "2026-07-18T14:01:45Z",
       "stargazers_count": 1,
       "url": "https://github.com/AthulSubashM/athulsubashm.github.io"
+    },
+    {
+      "pushed_at": "2026-05-15T07:39:46Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/ayush-pandey1/karmsetu"
     },
     {
       "pushed_at": "2026-05-17T10:44:37Z",
@@ -1732,6 +2259,11 @@
       "url": "https://github.com/Digital-Back-Office/website"
     },
     {
+      "pushed_at": "2026-06-08T21:11:57Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/DvzZDev/DvzZ-Portfolio-V2"
+    },
+    {
       "pushed_at": "2026-02-14T19:46:49Z",
       "stargazers_count": 1,
       "url": "https://github.com/Dylanjesus65/EcomerceAlf"
@@ -1740,6 +2272,11 @@
       "pushed_at": "2026-06-06T17:28:18Z",
       "stargazers_count": 1,
       "url": "https://github.com/dyne/dyne.github.io"
+    },
+    {
+      "pushed_at": "2026-07-21T21:22:30Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/elyrepaircafe/elyrepaircafe.org.uk"
     },
     {
       "pushed_at": "2026-07-25T18:02:18Z",
@@ -1757,9 +2294,24 @@
       "url": "https://github.com/FedericoIglesias/hotel_miranda"
     },
     {
+      "pushed_at": "2026-08-26T14:35:04Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/frankuxui/frankuxui.dev"
+    },
+    {
       "pushed_at": "2026-06-24T12:19:30Z",
       "stargazers_count": 1,
       "url": "https://github.com/GaspardCulis/GaspardCulis.github.io"
+    },
+    {
+      "pushed_at": "2026-10-02T23:29:44Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/GDGCochabamba/wgj-website"
+    },
+    {
+      "pushed_at": "2026-09-23T18:39:15Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/germanhyt/softlanding-laboratoria-colsubsidio-prod001"
     },
     {
       "pushed_at": "2026-07-26T20:13:19Z",
@@ -1797,6 +2349,26 @@
       "url": "https://github.com/iBroStudio/laravel-data-objects"
     },
     {
+      "pushed_at": "2026-04-20T23:39:36Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/igorexa34314/roby"
+    },
+    {
+      "pushed_at": "2026-01-31T17:42:49Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/jhoyer123/landingPage_dentist"
+    },
+    {
+      "pushed_at": "2026-10-03T03:11:45Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/jmerboila/MyPortfolio"
+    },
+    {
+      "pushed_at": "2026-03-03T16:08:46Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/JohannCABJ/espetoursweb"
+    },
+    {
       "pushed_at": "2026-04-10T15:38:45Z",
       "stargazers_count": 1,
       "url": "https://github.com/jordan-keller/jordan-keller-work"
@@ -1822,6 +2394,11 @@
       "url": "https://github.com/leonardo-henao/portafolio-leonardoh"
     },
     {
+      "pushed_at": "2026-08-13T05:14:38Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/MarianoGarciaGz/MarianoGarciaGz.github.io"
+    },
+    {
       "pushed_at": "2026-06-14T20:21:20Z",
       "stargazers_count": 1,
       "url": "https://github.com/MarxAlonso/portafolio"
@@ -1832,14 +2409,34 @@
       "url": "https://github.com/mathouqc/ulix-website"
     },
     {
+      "pushed_at": "2026-08-31T21:40:06Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/MattisJensen/homepage-devil-line"
+    },
+    {
+      "pushed_at": "2026-04-17T19:04:47Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/matto2/loft-rental"
+    },
+    {
       "pushed_at": "2026-06-12T12:22:29Z",
       "stargazers_count": 1,
       "url": "https://github.com/maximoospital/swaggedvision"
     },
     {
+      "pushed_at": "2026-11-26T17:28:55Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/mcxiaochenn/astro-theme-anzhiyu"
+    },
+    {
       "pushed_at": "2026-07-15T12:51:35Z",
       "stargazers_count": 1,
       "url": "https://github.com/mdashraful24/bistro-boss-restaurant-client"
+    },
+    {
+      "pushed_at": "2026-08-04T15:17:54Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/MineLittlePony/minelittlepony.github.io"
     },
     {
       "pushed_at": "2026-03-21T02:27:39Z",
@@ -1857,6 +2454,16 @@
       "url": "https://github.com/mzyy94/mzyy94.github.io"
     },
     {
+      "pushed_at": "2026-09-12T18:11:13Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/nathanrdodson/dodson.mba"
+    },
+    {
+      "pushed_at": "2026-11-05T07:30:57Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/navaneeth-dev/portfolio-v2"
+    },
+    {
       "pushed_at": "2026-04-27T12:49:55Z",
       "stargazers_count": 1,
       "url": "https://github.com/nicholasemanuel/gemma-boutique"
@@ -1870,6 +2477,11 @@
       "pushed_at": "2026-08-05T05:27:30Z",
       "stargazers_count": 1,
       "url": "https://github.com/nopalsis/soedirmanstudensummit-s3-2026"
+    },
+    {
+      "pushed_at": "2026-11-26T14:32:05Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/open-mercato/modules"
     },
     {
       "pushed_at": "2026-07-11T16:23:21Z",
@@ -1892,6 +2504,11 @@
       "url": "https://github.com/rhr3032/nuysdzin3032"
     },
     {
+      "pushed_at": "2026-07-29T17:44:59Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/Rode1o/Rode1o.github.io"
+    },
+    {
       "pushed_at": "2026-03-13T19:49:46Z",
       "stargazers_count": 1,
       "url": "https://github.com/Root-Expo-ry/rootexpo-website"
@@ -1910,6 +2527,11 @@
       "pushed_at": "2026-07-19T21:59:36Z",
       "stargazers_count": 1,
       "url": "https://github.com/sandroguras/my-site"
+    },
+    {
+      "pushed_at": "2026-06-15T15:54:08Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/SergeyMagera/gb-company-webpage"
     },
     {
       "pushed_at": "2026-07-10T04:24:30Z",
@@ -1942,9 +2564,24 @@
       "url": "https://github.com/stephangriesel/vistapeople-site"
     },
     {
+      "pushed_at": "2026-09-12T20:35:50Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/taed359/medicinal-herbs"
+    },
+    {
       "pushed_at": "2026-01-16T16:50:26Z",
       "stargazers_count": 1,
       "url": "https://github.com/Tawhide16/Next-class-client"
+    },
+    {
+      "pushed_at": "2026-07-13T03:37:34Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/thediligent/ALL4KiDS"
+    },
+    {
+      "pushed_at": "2026-04-25T02:52:48Z",
+      "stargazers_count": 1,
+      "url": "https://github.com/trannhukhoinguyen/ancient-tosuthien-v0-Astroplate"
     },
     {
       "pushed_at": "2026-04-25T02:52:48Z",
